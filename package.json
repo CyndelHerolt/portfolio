@@ -48,5 +48,11 @@
     "typescript": "^5.9.3",
     "vitest": "^5.1.2",
     "vue-tsc": "^3.4.1"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  },
+  "overrides": {
+    "tar": "^8.1.8"
   }
 }
