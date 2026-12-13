@@ -39,10 +39,8 @@ La galerie est désormais alimentée par ton dossier PHOTO (203 photos, 8 série
   - **Skate** (5 photos) : les skateurs sont reconnaissables.
   - **Japon** : une femme dans la foule à Osaka (`osaka-crowd`).
     → Pour retirer une photo, supprime sa ligne dans `content/photography.ts` et dans `assets-src/images.json`, puis relance `npm run images`.
-- [ ] **Dates des séries Paleo et Musique** : l’appareil (Sony α6000) indique mars 2014 pour Paleo et 2014–2015 pour Musique, alors que ton ancien site datait Paleo de janvier 2026. L’horloge de l’appareil n’était probablement pas réglée, donc aucune date n’est affichée pour ces deux séries. Donne-moi les vraies dates si tu veux les afficher.
-- [ ] **Lieux à préciser** : l’aquarium (juillet 2020), le skatepark (2018), les salles de concert et le feu d’artifice. Ils sont affichés de façon générique (« Aquarium », « Skatepark », « Sur scène »).
+- [ ] **Lieux à préciser** : l’aquarium, le skatepark et les salles de concert sont affichés de façon générique (« Aquarium », « Skatepark », « Sur scène »). Le lieu du feu d’artifice n’est pas précisé.
 - [ ] **Lieux déduits, à vérifier** : Gozo pour les photos de Malte du 14 juillet 2022 (déduit de tes anciennes légendes pour deux d’entre elles) ; Kyoto pour les photos du Japon des 1er et 2 août 2025 ; sanctuaire Namba Yasaka (Osaka) pour la tête de lion.
-- [ ] **Intitulés « Concerts » et « Un soir »** à la place d’une période pour les séries Musique et Feu d’artifice, faute de date fiable. À remplacer par une date ou un lieu si tu préfères.
 - [ ] **Texte de la page Photographie** : je n’y nomme plus d’appareil. Tes photos viennent de quatre appareils (Canon EOS 1100D, Nikon D5300, Sony α6000 et un téléphone), et non uniquement du Sony α6000 comme l’indiquait ton ancien site.
 
 - [ ] **Photo d’accueil (`me.png`)** : légende provisoire « En concert, en noir et blanc. » Si quelqu’un d’autre a pris la photo ou réalisé le collage, indique-le pour le créditer. → `i18n/locales/*.json` (`hero.photoCaption`, `hero.photoAlt`).

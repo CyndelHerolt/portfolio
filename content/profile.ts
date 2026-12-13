@@ -256,6 +256,7 @@ export const skills: SkillGroup[] = [
       { en: 'Photography', fr: 'Photographie' },
       { en: 'Photo editing', fr: 'Retouche photo' },
       { en: 'Interface design', fr: 'Design d’interface' },
+      { en: 'Analog collage', fr: 'Collage analogique' },
       'Photoshop',
       'Illustrator',
       'InDesign',

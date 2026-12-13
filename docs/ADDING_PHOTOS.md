@@ -55,11 +55,11 @@ p(
 
 Alt text describes what is in the picture, in a sentence; it does not start with "Photo of".
 
-Only add a date you are sure of. The camera metadata is reliable for the Canon EOS 1100D, the Nikon D5300 and the phone; it is not for the Sony α6000, whose clock was not set.
+Dates are optional; add one only if you are sure of it. Dates are not shown on the photography page, but are still used in the home-page selection. The camera metadata is reliable for the Canon EOS 1100D, the Nikon D5300 and the phone; it is not for the Sony α6000, whose clock was not set.
 
 To feature a photograph on the home page, add its id to `featuredPhotoIds`.
 
-A new series is a new entry in `photoSeries` with a title, period and short introduction in both languages.
+A new series is a new entry in `photoSeries` with a title, place and short introduction in both languages. Use a generic description when the exact place is unknown; do not infer one.
 
 ## 5. Check
 

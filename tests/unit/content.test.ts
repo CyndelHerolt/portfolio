@@ -164,6 +164,17 @@ describe('images', () => {
 })
 
 describe('photography', () => {
+  it('has a place for every series and photograph in both languages', () => {
+    for (const series of photoSeries) {
+      expect(series.place.en.trim(), `${series.id} English`).not.toBe('')
+      expect(series.place.fr.trim(), `${series.id} French`).not.toBe('')
+      for (const photo of series.photos) {
+        expect(photo.place.en.trim(), `${photo.id} English`).not.toBe('')
+        expect(photo.place.fr.trim(), `${photo.id} French`).not.toBe('')
+      }
+    }
+  })
+
   it('has unique photo ids', () => {
     const ids = allPhotos.map((photo) => photo.id)
     expect(new Set(ids).size).toBe(ids.length)

@@ -27,18 +27,18 @@
     "eyebrow": "Portfolio — Edition 2026",
     "titleLine1": "Full-Stack",
     "titleLine2": "Web Developer.",
-    "intro": "I build web applications with Symfony, Vue.js and Nuxt, bringing a visual designer’s eye to software development.",
+    "intro": "I build web applications with Symfony, Vue.js and Nuxt.",
     "location": "Based in France.",
     "availability": "Open to international opportunities.",
     "ctaWork": "Explore my work",
     "ctaResume": "View résumé",
     "figure": "Fig. 01",
-    "photoCaption": "At a concert, in black and white.",
+    "photoCaption": "Hi, it's me!",
     "photoAlt": "Cyndel Herolt at a concert, in glasses and a denim jacket, chin resting on one hand, stage lights behind. Black-and-white photograph framed by a torn-paper collage.",
     "facts": {
       "experience": "Building production software since 2022",
       "stack": "Symfony · API Platform · Vue.js · Nuxt",
-      "languages": "French, English (C1)"
+      "languages": "French, English (C1), Japanese (A2)"
     }
   },
   "home": {
@@ -105,8 +105,7 @@
     "skillsFamiliar": "Used in projects and studies",
     "educationTitle": "Education",
     "certificationsTitle": "Certification",
-    "languagesTitle": "Languages",
-    "builtWith": "This site is built with Nuxt 4, TypeScript and Nuxt i18n. Those tools are listed here, not in my skills, unless I use them at work."
+    "languagesTitle": "Languages"
   },
   "photography": {
     "title": "Photography",

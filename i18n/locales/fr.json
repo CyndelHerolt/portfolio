@@ -27,18 +27,18 @@
     "eyebrow": "Portfolio — Édition 2026",
     "titleLine1": "Développeuse",
     "titleLine2": "web full-stack.",
-    "intro": "Je développe des applications web avec Symfony, Vue.js et Nuxt, en y apportant un regard de designer graphique.",
+    "intro": "Je développe des applications web avec Symfony, Vue.js et Nuxt.",
     "location": "Basée en France.",
     "availability": "Ouverte aux opportunités internationales.",
     "ctaWork": "Découvrir mes projets",
     "ctaResume": "Voir le CV",
     "figure": "Fig. 01",
-    "photoCaption": "En concert, en noir et blanc.",
+    "photoCaption": "Coucou c'est moi !",
     "photoAlt": "Cyndel Herolt en concert, lunettes et veste en jean, le menton posé sur la main, les lumières de la scène derrière. Photographie en noir et blanc encadrée d’un collage de papier déchiré.",
     "facts": {
       "experience": "Développe des logiciels en production depuis 2022",
       "stack": "Symfony · API Platform · Vue.js · Nuxt",
-      "languages": "Français, anglais (C1)"
+      "languages": "Français, anglais (C1), japonais (A2)"
     }
   },
   "home": {
@@ -105,12 +105,11 @@
     "skillsFamiliar": "Utilisées en projets et en formation",
     "educationTitle": "Formation",
     "certificationsTitle": "Certification",
-    "languagesTitle": "Langues",
-    "builtWith": "Ce site est construit avec Nuxt 4, TypeScript et Nuxt i18n. Ces outils figurent ici, et non dans mes compétences, tant que je ne les utilise pas au travail."
+    "languagesTitle": "Langues"
   },
   "photography": {
     "title": "Photographie",
-    "lede": "Je photographie la structure et la lumière : treillis, câbles, os, pierre, scènes, traînées de lumière. Huit séries, prises au fil des années avec l’appareil que j’avais à ce moment-là.",
+    "lede": "Je photographie la structure et la lumière. Huit séries, prises au fil des années.",
     "series": "Séries",
     "count": "{count} photographie | {count} photographies",
     "open": "Ouvrir la photographie : {alt}",

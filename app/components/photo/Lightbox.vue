@@ -12,7 +12,7 @@ const props = defineProps<{ photos: Photo[] }>()
 const index = defineModel<number | null>('index', { required: true })
 
 const { t } = useI18n()
-const { l, locale } = useLocalized()
+const { l } = useLocalized()
 const dialog = useTemplateRef<HTMLDialogElement>('dialog')
 let opener: HTMLElement | null = null
 
@@ -99,7 +99,6 @@ function preloadNeighbours(current: number) {
         <UiResponsiveImage :id="photo.id" :alt="l(photo.alt)" sizes="100vw" priority class="image" />
         <figcaption class="caption">
           <span>{{ l(photo.place) }}</span>
-          <span v-if="photo.date" class="label">{{ formatMonth(photo.date, locale) }}</span>
         </figcaption>
       </figure>
 

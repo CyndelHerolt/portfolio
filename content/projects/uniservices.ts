@@ -84,7 +84,7 @@ export const uniservices: Project = {
             {
               type: 'text',
               paragraphs: [
-                'UniServices brings together the tools a university institute runs on: authentication, the intranet, timetables, absences, student records, portfolios, internships, a helpdesk, vehicle bookings. Each one is an independent module on top of a shared Symfony core.',
+                'UniServices brings together the tools a university institute runs on: authentication, the intranet, timetables, absences, student records, portfolios, internships, a helpdesk, vehicle bookings and more. Each one is an independent module on top of a shared Symfony core.',
                 'I am the only web developer in the institute’s IT department. I proposed the project, made its main technical choices and wrote the majority of its code. This page separates what the project is, what the team built and what I built.',
               ],
             },
@@ -97,7 +97,7 @@ export const uniservices: Project = {
             {
               type: 'text',
               paragraphs: [
-                'The institute’s staff and students relied on a large intranet built over several years. New needs kept arriving (absences, assessments, internships, scheduling) and every addition had to be fitted into one tightly connected application.',
+                'The institute’s staff and students relied on a large intranet built over several years. As needs grew, every new feature had to fit into a tightly coupled application. We also wanted to bring several tools together in one place, avoiding multiple access points and simplifying the user experience.',
                 'The repository describes the goal plainly: rebuild the intranet so that it is more modular, easier to maintain, and easier to use. With a team of two, maintainability was not a preference but a condition for the project to exist at all.',
               ],
             },
@@ -129,7 +129,7 @@ export const uniservices: Project = {
                 'Designed the applications: user journeys, navigation between modules, interface conventions.',
                 'Defined the software architecture: core, bundles, shared front-end layer, API contracts.',
                 'Developed back end and front end: Symfony entities, API Platform resources, security, Vue.js applications.',
-                'Coordinate the technical work, review and correct the code of the second developer.',
+                'Coordinate the technical work, review and correct the code.',
                 'Write most of the technical documentation in the repository.',
               ],
             },
@@ -142,7 +142,7 @@ export const uniservices: Project = {
             {
               type: 'text',
               paragraphs: [
-                'I work with a teacher who is also deputy director of the institute. He recruited me as an apprentice, taught me most of what I know about Symfony, and remains a developer on the project. Our roles have shifted over time: today I lead the architecture and day-to-day development, and we review each other’s work.',
+                'I work with a Web Development teacher. He recruited me as an apprentice, taught me most of what I know about Symfony, and remains a developer on the project. Our roles have shifted over time: today I lead the architecture and day-to-day development, and we review each other’s work.',
               ],
             },
             {
@@ -154,20 +154,18 @@ export const uniservices: Project = {
                 'Continuous integration with five GitHub Actions workflows; PHPUnit, Vitest and Cypress test suites.',
               ],
               team: [
-                'My colleague designed and built several of the newer modules (documents, finance, messaging, questionnaires, internships) and the shell application that hosts the bundles.',
-                'A third contributor created the helpdesk module.',
-                'Both contributed to the core and to modules I started.',
+                'My colleague designed and built several of the newer modules.',
+                'An intern contributed to creating the Helpdesk module.',
+                'The head of the IT department set up the production server.',
               ],
               mine: [
-                'Created the auth, intranet, UniFolio and vehicle fleet (ParcAuto) bundles, and wrote most of their code.',
-                'Most of the work on the Symfony core: 540 of its 711 commits.',
-                'Intranet features: role-based dashboards, absences and justification workflow, assessments, teaching progress tracking, student records and import, attendance.',
+                'Created and developed the auth, intranet and vehicle fleet (ParcAuto) bundles.',
+                'Most of the work on the Symfony core.',
+                'Intranet features: role-based dashboards, absences and justifications, assessments, teaching progress tracking, student records and imports, attendance.',
                 'Authentication with HTTP-only cookies and rotating refresh tokens.',
                 'Per-institution settings with encrypted secrets, multi-institution support, installation wizard.',
-                'Documentation of the widget system, training structure, academic calendar, authentication and vehicle fleet module.',
+                'Technical documentation.',
               ],
-              source:
-                'Source: public git history of IUTTroyes/uniServices, December 2026. Across the repository, 1,338 of 1,703 non-automated commits are mine. Commit counts show ownership, not impact.',
             },
           ],
         },
@@ -227,6 +225,7 @@ export const uniservices: Project = {
                 'Authentication for a single-page app. Tokens live in HTTP-only cookies, access tokens expire after 15 minutes, refresh tokens rotate on every use, and the front end queues requests while a refresh is in flight.',
                 'One dashboard, many profiles. The backend describes widgets and which profiles may see them, returns a catalogue filtered for the user, and refuses data for widgets they are not allowed to see. The front end resolves each widget through a registry.',
                 'Several institutions, one codebase. Global settings with per-institution overrides, merged recursively. API keys are encrypted with libsodium and never sent back to the browser.',
+                'A comprehensive permissions system that supports a wide range of use cases.',
                 'Business rules with real consequences. In the vehicle fleet module, a vehicle is blocked when an inspection is due, and two managers cannot approve overlapping bookings for the same car.',
               ],
             },
@@ -346,7 +345,7 @@ export const uniservices: Project = {
             {
               type: 'text',
               paragraphs: [
-                'Le personnel et les étudiants de l’IUT s’appuyaient sur un intranet important, construit au fil des années. Les besoins s’ajoutaient (absences, évaluations, stages, planification) et chaque ajout devait trouver sa place dans une application fortement couplée.',
+                'Le personnel et les étudiants de l’IUT s’appuyaient sur un intranet important, construit au fil des années. Les besoins s’ajoutaient et chaque ajout devait trouver sa place dans une application fortement couplée. On avait aussi la volonté de réunir plusieurs outils au même endroit pour éviter de multiplier les accès et par conséquent simplifier l\'expérience utilisateur.',
                 'Le dépôt formule l’objectif simplement : refondre l’intranet pour le rendre plus modulaire, plus facile à maintenir et plus agréable à utiliser. Avec une équipe de deux, la maintenabilité n’était pas une préférence mais la condition d’existence du projet.',
               ],
             },
@@ -378,7 +377,7 @@ export const uniservices: Project = {
                 'Conception des applications : parcours utilisateurs, navigation entre modules, conventions d’interface.',
                 'Définition de l’architecture logicielle : noyau, bundles, couche front partagée, contrats d’API.',
                 'Développement backend et frontend : entités Symfony, ressources API Platform, sécurité, applications Vue.js.',
-                'Coordination technique, relecture et correction du code du second développeur.',
+                'Coordination technique, relecture et correction du code.',
                 'Rédaction de l’essentiel de la documentation technique du dépôt.',
               ],
             },
@@ -391,7 +390,7 @@ export const uniservices: Project = {
             {
               type: 'text',
               paragraphs: [
-                'Je travaille avec un enseignant, également directeur adjoint de l’IUT. C’est lui qui m’a recrutée en alternance et m’a appris l’essentiel de ce que je sais de Symfony ; il reste développeur sur le projet. Nos rôles ont évolué : aujourd’hui je pilote l’architecture et le développement au quotidien, et nous relisons mutuellement notre travail.',
+                'Je travaille avec un enseignant en développement web. C’est lui qui m’a recrutée en alternance et m’a appris l’essentiel de ce que je sais de Symfony ; il reste développeur sur le projet. Nos rôles ont évolué : aujourd’hui je pilote l’architecture et le développement au quotidien, et nous relisons mutuellement notre travail.',
               ],
             },
             {
@@ -403,20 +402,18 @@ export const uniservices: Project = {
                 'Intégration continue avec cinq workflows GitHub Actions ; tests PHPUnit, Vitest et Cypress.',
               ],
               team: [
-                'Mon collègue a conçu et développé plusieurs des modules les plus récents (documents, finances, messagerie, questionnaires, stages) ainsi que l’application shell qui héberge les bundles.',
-                'Un troisième contributeur a créé le module d’assistance.',
-                'Tous deux ont contribué au noyau et à des modules que j’ai initiés.',
+                'Mon collègue a conçu et développé plusieurs des modules les plus récents.',
+                'Un stagiaire a contribué a la création du module d’assistance "Helpdesk.',
+                'Le responsable du service informatique a mis en place le serveur pour la production.',
               ],
               mine: [
-                'Création des bundles auth, intranet, UniFolio et parc automobile (ParcAuto), dont j’ai écrit l’essentiel du code.',
-                'L’essentiel du travail sur le noyau Symfony : 540 de ses 711 commits.',
-                'Fonctionnalités de l’intranet : tableaux de bord par profil, absences et justificatifs, évaluations, suivi de l’avancement des enseignements, scolarité et import des étudiants, pointage de présence.',
+                'Création et développement des bundles auth, intranet et parc automobile (ParcAuto).',
+                'L’essentiel du travail sur le noyau Symfony.',
+                'Fonctionnalités de l’intranet : tableaux de bord par profil, absences et justificatifs, évaluations, suivi de l’avancement des enseignements, scolarité et import des étudiants, pointage de présence etc.',
                 'Authentification par cookies HTTP-only et refresh tokens à rotation.',
                 'Paramètres par établissement avec secrets chiffrés, gestion multi-établissements, assistant d’installation.',
-                'Documentation du système de widgets, de la structure des formations, du calendrier universitaire, de l’authentification et du parc automobile.',
+                'Documentations techniques.',
               ],
-              source:
-                'Source : historique git public d’IUTTroyes/uniServices, décembre 2026. Sur l’ensemble du dépôt, 1 338 des 1 703 commits non automatisés sont les miens. Un nombre de commits indique une responsabilité, pas un impact.',
             },
           ],
         },
@@ -476,6 +473,7 @@ export const uniservices: Project = {
                 'L’authentification d’une application monopage. Les tokens sont dans des cookies HTTP-only, les access tokens expirent au bout de 15 minutes, les refresh tokens changent à chaque usage, et le front met les requêtes en file d’attente pendant un rafraîchissement.',
                 'Un tableau de bord, plusieurs profils. Le backend décrit les widgets et les profils autorisés, renvoie un catalogue filtré pour l’utilisateur et refuse les données d’un widget non autorisé. Le front résout chaque widget via un registre.',
                 'Plusieurs établissements, un seul code. Des paramètres globaux surchargés par établissement, fusionnés récursivement. Les clés d’API sont chiffrées avec libsodium et ne sont jamais renvoyées au navigateur.',
+                'Un système de droits et permissions poussé qui permet de gérer une grande variété de cas d’usage.',
                 'Des règles métier aux conséquences réelles. Dans le module de parc automobile, un véhicule est bloqué quand un contrôle est dû, et deux gestionnaires ne peuvent pas valider des réservations qui se chevauchent pour la même voiture.',
               ],
             },

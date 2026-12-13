@@ -189,7 +189,7 @@ export interface Photo {
 export interface PhotoSeries {
   id: string
   title: Localized
-  period: Localized
+  place: Localized
   intro: Localized
   photos: Photo[]
 }

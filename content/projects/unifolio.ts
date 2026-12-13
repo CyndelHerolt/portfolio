@@ -121,7 +121,7 @@ export const unifolio: Project = {
             {
               type: 'text',
               paragraphs: [
-                'UniFolio V1 is in use in the multimedia department. A second version was started, then folded into UniServices as one of its bundles, which I created: the same domain, rebuilt on an API and a Vue.js front end.',
+                'UniFolio V1 is in use in the multimedia department. A second version was started, then folded into UniServices as one of its bundles: the same domain, rebuilt on an API and a Vue.js front end.',
               ],
             },
           ],
@@ -135,7 +135,7 @@ export const unifolio: Project = {
               items: [
                 'Model the domain before the screens. The competency framework drove everything else.',
                 'Users judge a tool on its worst afternoon: imports, errors and edge cases matter as much as the main flow.',
-                'Rebuilding it inside UniServices showed me clearly what I would design differently, which is the point.',
+                'Designing V2 made me realise how much I had improved in web development and design.',
               ],
             },
           ],
@@ -243,7 +243,7 @@ export const unifolio: Project = {
             {
               type: 'text',
               paragraphs: [
-                'UniFolio V1 est en service au département MMI. Une seconde version a été commencée, puis intégrée à UniServices sous la forme d’un bundle que j’ai créé : le même domaine, reconstruit sur une API et un front Vue.js.',
+                'UniFolio V1 est en service au département MMI. Une seconde version a été commencée, puis intégrée à UniServices sous la forme d’un bundle : le même domaine, reconstruit sur une API et un front Vue.js.',
               ],
             },
           ],
@@ -257,7 +257,7 @@ export const unifolio: Project = {
               items: [
                 'Modéliser le domaine avant les écrans. Le référentiel de compétences a guidé tout le reste.',
                 'Un outil se juge sur ses pires moments : imports, erreurs et cas limites comptent autant que le parcours principal.',
-                'Le reconstruire dans UniServices m’a montré clairement ce que je concevrais autrement, et c’est tout l’intérêt.',
+                'La conception de la V2 m’a montré clairement ce que j\'avais fait de sérieux progrès en développement web et en conception.',
               ],
             },
           ],

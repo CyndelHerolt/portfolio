@@ -35,7 +35,7 @@ const current = ref<number | null>(null)
       <header class="series-head grid">
         <p class="label index" aria-hidden="true">{{ String(i + 1).padStart(2, '0') }}</p>
         <h2 :id="`${series.id}-title`" class="series-title">{{ l(series.title) }}</h2>
-        <p class="meta label">{{ l(series.period) }} · {{ t('photography.count', series.photos.length) }}</p>
+        <p class="meta label">{{ l(series.place) }} · {{ t('photography.count', series.photos.length) }}</p>
         <p class="intro serif">{{ l(series.intro) }}</p>
       </header>
       <PhotoGrid :photos="series.photos" :offset="offsets[i]!" @open="current = $event" />

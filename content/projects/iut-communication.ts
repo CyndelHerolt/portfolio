@@ -103,7 +103,7 @@ export const iutCommunication: Project = {
             {
               type: 'text',
               paragraphs: [
-                'Alongside development, I design printed and digital material for the institute’s events. These projects are small, with fixed dates and real constraints: a printer’s deadline, a sign that has to be readable from across a hall, a visual that has to work on a phone.',
+                'Alongside development, I had the opportunity to create printed and digital materials for the institute’s events. These projects are small, with fixed dates and real constraints: a printer’s deadline, a sign that has to be readable from across a hall, a visual that has to work on a phone.',
               ],
             },
           ],
@@ -177,7 +177,7 @@ export const iutCommunication: Project = {
             {
               type: 'text',
               paragraphs: [
-                'En parallèle du développement, je conçois des supports imprimés et numériques pour les événements de l’IUT. Ce sont de petits projets, avec des dates fixes et de vraies contraintes : la date limite de l’imprimeur, un panneau lisible depuis l’autre bout d’un hall, un visuel qui doit fonctionner sur un téléphone.',
+                'En parallèle du développement, j\'ai eu l\'occasion de créer des supports imprimés et numériques pour les événements de l’IUT. Ce sont de petits projets, avec des dates fixes et de vraies contraintes : la date limite de l’imprimeur, un panneau lisible depuis l’autre bout d’un hall, un visuel qui doit fonctionner sur un téléphone.',
               ],
             },
           ],

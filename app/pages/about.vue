@@ -52,7 +52,6 @@ usePageSeo(() => ({
             </ul>
           </div>
         </div>
-        <p class="note">{{ t('about.builtWith') }}</p>
       </section>
 
       <div class="facts grid">

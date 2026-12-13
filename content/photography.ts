@@ -17,12 +17,15 @@ const p = (id: string, alt: [string, string], place: [string, string], date?: st
 })
 
 const tokyo: [string, string] = ['Tokyo', 'Tokyo']
+const skyTree: [string, string] = ['Sky Tree, Tokyo', 'Sky Tree, Tokyo']
 const asakusa: [string, string] = ['Asakusa, Tokyo', 'Asakusa, Tokyo']
 const minato: [string, string] = ['Minato, Tokyo', 'Minato, Tokyo']
+const shinjuku: [string, string] = ['Shinjuku, Tokyo', 'Shinjuku, Tokyo']
 const japan: [string, string] = ['Japan', 'Japon']
 const yamanaka: [string, string] = ['Lake Yamanaka', 'Lac Yamanaka']
 const kyoto: [string, string] = ['Kyoto', 'Kyoto']
-const settsu: [string, string] = ['Settsu, Osaka', 'Settsu, Osaka']
+const kamigamo: [string, string] = ['Kamigamo Shrine, Kyoto', 'Sanctuaire Kamigamo, Kyoto']
+const settsu: [string, string] = ['Settsu', 'Settsu']
 const osaka: [string, string] = ['Osaka', 'Osaka']
 const shinsekai: [string, string] = ['Shinsekai, Osaka', 'Shinsekai, Osaka']
 const namba: [string, string] = ['Namba Yasaka Shrine, Osaka', 'Sanctuaire Namba Yasaka, Osaka']
@@ -34,16 +37,23 @@ const valletta: [string, string] = ['Valletta, Malta', 'La Valette, Malte']
 const malta: [string, string] = ['Malta', 'Malte']
 const gozo: [string, string] = ['Gozo, Malta', 'Gozo, Malte']
 const stage: [string, string] = ['On stage', 'Sur scène']
-const fireworks: [string, string] = ['Fireworks', 'Feu d’artifice']
-const nevache: [string, string] = ['Névache, Hautes-Alpes', 'Névache, Hautes-Alpes']
-const aquarium: [string, string] = ['Aquarium', 'Aquarium']
-const skatepark: [string, string] = ['Skatepark', 'Skatepark']
+const wampas: [string, string] = ['Chalky Rock Festival, The Wampas', 'Festival Chalky Rock, Les Wampas']
+const youngerSpirit: [string, string] = ['Nos rêves font du bruit festival, Younger Spirit', 'Festival Nos rêves font du bruit, Younger Spirit']
+const fragile: [string, string] = ['Nos rêves font du bruit festival, FRAGILE', 'Festival Nos rêves font du bruit, FRAGILE']
+const nastyJoe: [string, string] = ['Nos rêves font du bruit festival, NASTY JOE', 'Festival Nos rêves font du bruit, NASTY JOE']
+const noDogsAllowed: [string, string] = ['Nos rêves font du bruit festival, No Dogs Allowed', 'Festival Nos rêves font du bruit, No Dogs Allowed']
+const sheriff: [string, string] = ['Nos rêves font du bruit festival, The Sheriff', 'Festival Nos rêves font du bruit, Les Sheriff']
+const pamela: [string, string] = ['Nos rêves font du bruit festival, PAMELA', 'Festival Nos rêves font du bruit, PAMELA']
+const troyes: [string, string] = ['Troyes', 'Troyes']
+const nevache: [string, string] = ['Névache, High Alps', 'Névache, Hautes-Alpes']
+const laRochelle: [string, string] = ['La Rochelle', 'La Rochelle']
+const skatepark: [string, string] = ['Chapelle Saint Luc Skatepark', 'Skatepark de La Chapelle St Luc']
 
 export const photoSeries: PhotoSeries[] = [
   {
     id: 'japan',
     title: { en: 'Summer in Japan', fr: 'Un été au Japon' },
-    period: { en: 'July — August 2025', fr: 'Juillet — août 2025' },
+    place: { en: 'Japan', fr: 'Japon' },
     intro: {
       en: 'Wires, lanterns, steel lattices and shrine gates. Three weeks of looking up, from Tokyo to Osaka.',
       fr: 'Des câbles, des lanternes, des structures d’acier et des portiques. Trois semaines à lever les yeux, de Tokyo à Osaka.',
@@ -55,7 +65,7 @@ export const photoSeries: PhotoSeries[] = [
           'The lattice of Tokyo Skytree seen from its base, rising into a pale blue sky.',
           'La structure en treillis de la Tokyo Skytree vue depuis sa base, sur un ciel bleu pâle.',
         ],
-        tokyo,
+        skyTree,
         '2025-07',
       ),
       p(
@@ -64,7 +74,7 @@ export const photoSeries: PhotoSeries[] = [
           'A modern building with a slatted facade beside a tree-lined canal.',
           'Un bâtiment moderne à la façade ajourée, au bord d’un canal bordé d’arbres.',
         ],
-        tokyo,
+        skyTree,
         '2025-07',
       ),
       p(
@@ -73,7 +83,7 @@ export const photoSeries: PhotoSeries[] = [
           'An office building lit by low evening sun above a canal.',
           'Un immeuble de bureaux éclairé par le soleil rasant du soir, au-dessus d’un canal.',
         ],
-        tokyo,
+        skyTree,
         '2025-07',
       ),
       p(
@@ -82,7 +92,7 @@ export const photoSeries: PhotoSeries[] = [
           'Apartment buildings at golden hour, reflected in the still water of a canal.',
           'Des immeubles à l’heure dorée, reflétés dans l’eau immobile d’un canal.',
         ],
-        tokyo,
+        skyTree,
         '2025-07',
       ),
       p(
@@ -157,7 +167,7 @@ export const photoSeries: PhotoSeries[] = [
           'A small blue building with a clock on its corner, at a street junction.',
           'Un petit bâtiment bleu orné d’une horloge à l’angle d’un carrefour.',
         ],
-        tokyo,
+        minato,
         '2025-07',
       ),
       p(
@@ -172,7 +182,7 @@ export const photoSeries: PhotoSeries[] = [
           'Paper fortunes knotted in dense white clusters against a dark background.',
           'Des papiers de bonne aventure noués en grappes blanches serrées sur fond sombre.',
         ],
-        tokyo,
+        minato,
         '2025-07',
       ),
       p(
@@ -234,7 +244,7 @@ export const photoSeries: PhotoSeries[] = [
           'A shopping street lined with vertical signs and a camera shop.',
           'Une rue commerçante bordée d’enseignes verticales et d’un magasin d’appareils photo.',
         ],
-        japan,
+        shinjuku,
         '2025-07',
       ),
       p(
@@ -243,7 +253,7 @@ export const photoSeries: PhotoSeries[] = [
           'An amateur baseball game on a dirt field under an overcast sky, seen through a net.',
           'Un match de baseball amateur sur un terrain de terre, sous un ciel couvert, vu à travers un filet.',
         ],
-        japan,
+        tokyo,
         '2025-08',
       ),
       p(
@@ -351,14 +361,14 @@ export const photoSeries: PhotoSeries[] = [
         kyoto,
         '2025-08',
       ),
-      p('kyoto-torii', ['A vermilion torii gate in a forest.', 'Un torii vermillon dans une forêt.'], kyoto, '2025-08'),
+      p('kyoto-torii', ['A vermilion torii gate in a forest.', 'Un torii vermillon dans une forêt.'], kamigamo, '2025-08'),
       p(
         'kyoto-torii-lawn',
         [
           'A vermilion torii on a lawn, a second gate visible beyond.',
           'Un torii vermillon sur une pelouse, un second portique visible au-delà.',
         ],
-        kyoto,
+        kamigamo,
         '2025-08',
       ),
       p(
@@ -367,7 +377,7 @@ export const photoSeries: PhotoSeries[] = [
           'Sake barrels stacked in rows, wrapped in painted labels.',
           'Des tonneaux de saké empilés en rangées, enveloppés d’étiquettes peintes.',
         ],
-        kyoto,
+        kamigamo,
         '2025-08',
       ),
       p(
@@ -376,7 +386,7 @@ export const photoSeries: PhotoSeries[] = [
           'A stone path through a tunnel of vermilion torii gates in deep shade.',
           'Un chemin de pierre sous une enfilade de torii vermillon, dans l’ombre.',
         ],
-        kyoto,
+        kamigamo,
         '2025-08',
       ),
       p(
@@ -385,7 +395,7 @@ export const photoSeries: PhotoSeries[] = [
           'City rooftops seen from a wooded hill, mountains on the horizon.',
           'Les toits de la ville vus depuis une colline boisée, des montagnes à l’horizon.',
         ],
-        kyoto,
+        kamigamo,
         '2025-08',
       ),
       p(
@@ -394,7 +404,7 @@ export const photoSeries: PhotoSeries[] = [
           'A man in a cap walking away along a sunlit path beside an orange fence.',
           'Un homme en casquette s’éloignant sur un chemin ensoleillé, le long d’une clôture orange.',
         ],
-        kyoto,
+        kamigamo,
         '2025-08',
       ),
       p(
@@ -412,7 +422,7 @@ export const photoSeries: PhotoSeries[] = [
           'A delivery scooter parked in a narrow street lined with low houses.',
           'Un scooter de livraison garé dans une rue étroite bordée de maisons basses.',
         ],
-        japan,
+        kyoto,
         '2025-08',
       ),
       p(
@@ -457,13 +467,13 @@ export const photoSeries: PhotoSeries[] = [
       p(
         'osaka-stone-lanterns',
         ['Stone lanterns and engraved stelae under green leaves.', 'Des lanternes de pierre et des stèles gravées sous le feuillage.'],
-        osaka,
+        namba,
         '2025-08',
       ),
       p(
         'osaka-monument',
         ['An engraved stone monument among pruned pines and cycads.', 'Un monument de pierre gravé entre des pins taillés et des cycas.'],
-        osaka,
+        namba,
         '2025-08',
       ),
       p(
@@ -472,7 +482,7 @@ export const photoSeries: PhotoSeries[] = [
           'The outdoor staircase of an apartment building, half hidden by trees.',
           'L’escalier extérieur d’un immeuble, à moitié caché par les arbres.',
         ],
-        osaka,
+        namba,
         '2025-08',
       ),
       p(
@@ -521,11 +531,11 @@ export const photoSeries: PhotoSeries[] = [
   },
   {
     id: 'cabinet',
-    title: { en: 'Cabinet of bones', fr: 'Cabinet d’os' },
-    period: { en: 'Paris', fr: 'Paris' },
+    title: { en: 'Paleontology and Comparative Anatomy', fr: 'Paléontologie et Anatomie Comparée' },
+    place: { en: 'Paris', fr: 'Paris' },
     intro: {
-      en: 'Skeletons and specimens in warm museum light. Structure, again.',
-      fr: 'Squelettes et spécimens dans la lumière chaude du muséum. La structure, encore.',
+      en: 'Skeletons and specimens frozen in time.',
+      fr: 'Squelettes et spécimens figés dans le temps.',
     },
     photos: [
       p(
@@ -665,7 +675,7 @@ export const photoSeries: PhotoSeries[] = [
   {
     id: 'malta',
     title: { en: 'Limestone', fr: 'Calcaire' },
-    period: { en: 'July 2022', fr: 'Juillet 2022' },
+    place: { en: 'Malta', fr: 'Malte' },
     intro: {
       en: 'Malta in summer: honey-coloured stone, closed balconies, a sea that never quite ends.',
       fr: 'Malte en été : la pierre couleur miel, les balcons fermés, une mer qui ne finit jamais vraiment.',
@@ -683,7 +693,7 @@ export const photoSeries: PhotoSeries[] = [
       p(
         'malta-lizard',
         ['A small green lizard basking on a stone slab.', 'Un petit lézard vert se chauffant sur une dalle de pierre.'],
-        malta,
+        valletta,
         '2022-07',
       ),
       p(
@@ -713,7 +723,7 @@ export const photoSeries: PhotoSeries[] = [
       p(
         'malta-market',
         ['A street market under strings of festive garlands.', 'Un marché de rue sous des guirlandes de fête.'],
-        malta,
+        valletta,
         '2022-07',
       ),
       p(
@@ -722,7 +732,7 @@ export const photoSeries: PhotoSeries[] = [
           'Limestone buildings with enclosed balconies against a deep blue sky.',
           'Des immeubles de calcaire aux balcons fermés sur un ciel bleu profond.',
         ],
-        malta,
+        valletta,
         '2022-07',
       ),
       p(
@@ -737,13 +747,13 @@ export const photoSeries: PhotoSeries[] = [
           'A dark bronze sculpture of two figures at the foot of a stone staircase.',
           'Une sculpture de bronze sombre représentant deux figures, au pied d’un escalier de pierre.',
         ],
-        malta,
+        valletta,
         '2022-07',
       ),
       p(
         'malta-church',
         ['A baroque church facade with twin bell towers.', 'Une façade d’église baroque flanquée de deux clochers.'],
-        malta,
+        valletta,
         '2022-07',
       ),
       p(
@@ -755,7 +765,7 @@ export const photoSeries: PhotoSeries[] = [
       p(
         'malta-narrow-sky',
         ['Two facades with balconies framing a narrow strip of sky.', 'Deux façades à balcons encadrant une étroite bande de ciel.'],
-        malta,
+        valletta,
         '2022-07',
       ),
       p(
@@ -835,7 +845,7 @@ export const photoSeries: PhotoSeries[] = [
   {
     id: 'stage',
     title: { en: 'Stage lights', fr: 'Lumières de scène' },
-    period: { en: 'Concerts', fr: 'Concerts' },
+    place: { en: stage[0], fr: stage[1] },
     intro: {
       en: 'Concerts seen from the pit: backlight, smoke, bodies in motion.',
       fr: 'Des concerts vus depuis la fosse : contre-jours, fumée, corps en mouvement.',
@@ -847,7 +857,7 @@ export const photoSeries: PhotoSeries[] = [
           'A singer in silhouette at the microphone, backlit by warm stage lights.',
           'Un chanteur en silhouette au micro, à contre-jour des lumières chaudes de la scène.',
         ],
-        stage,
+        noDogsAllowed,
       ),
       p(
         'stage-keyboard-singer',
@@ -855,22 +865,22 @@ export const photoSeries: PhotoSeries[] = [
           'A musician singing behind a keyboard under white spotlights.',
           'Un musicien chantant derrière un clavier sous des projecteurs blancs.',
         ],
-        stage,
+        noDogsAllowed,
       ),
       p(
         'stage-singer-riser',
         ['A singer standing on a riser, lit from behind.', 'Un chanteur debout sur une estrade, éclairé par l’arrière.'],
-        stage,
+        noDogsAllowed,
       ),
       p(
         'stage-bassist-beam',
         ['A bassist playing in a single beam of light.', 'Un bassiste jouant dans un unique faisceau de lumière.'],
-        stage,
+        noDogsAllowed,
       ),
       p(
         'stage-drummer-screens',
         ['A drummer behind his kit and clear acoustic screens.', 'Un batteur derrière sa batterie et des écrans acoustiques transparents.'],
-        stage,
+        noDogsAllowed,
       ),
       p(
         'stage-guitarist-jump',
@@ -878,7 +888,7 @@ export const photoSeries: PhotoSeries[] = [
           'A guitarist leaping with one leg raised high, under spotlights.',
           'Un guitariste en plein saut, une jambe levée haut, sous les projecteurs.',
         ],
-        stage,
+        noDogsAllowed,
       ),
       p(
         'stage-band-arms',
@@ -886,7 +896,12 @@ export const photoSeries: PhotoSeries[] = [
           'A band on stage, the singer raising both arms toward warm lights.',
           'Un groupe sur scène, le chanteur levant les deux bras vers les lumières chaudes.',
         ],
-        stage,
+        noDogsAllowed,
+      ),
+      p(
+        'stage-high-kick',
+        ['A guitarist kicking one leg high under the stage lights.', 'Un guitariste lançant une jambe haut sous les lumières de la scène.'],
+        noDogsAllowed,
       ),
       p(
         'stage-guitar-raised',
@@ -894,17 +909,17 @@ export const photoSeries: PhotoSeries[] = [
           'A guitarist seen from below raising his guitar, beams of light behind.',
           'Un guitariste vu d’en bas brandissant sa guitare, des faisceaux de lumière derrière lui.',
         ],
-        stage,
+        nastyJoe,
       ),
       p(
         'stage-guitarist-blue',
         ['A guitarist playing in cold blue light.', 'Un guitariste jouant dans une lumière bleue et froide.'],
-        stage,
+        nastyJoe,
       ),
       p(
         'stage-keyboard-hair',
-        ['A keyboard player bent over, hair flying.', 'Une claviériste penchée sur son instrument, les cheveux en mouvement.'],
-        stage,
+        ['A young man enjoying the moment.', 'Un jeune homme qui profite du moment.'],
+        nastyJoe,
       ),
       p(
         'stage-guitarist-silhouette',
@@ -912,38 +927,38 @@ export const photoSeries: PhotoSeries[] = [
           'A guitarist in silhouette among blue and orange stage lights.',
           'Un guitariste en silhouette entre les lumières bleues et orange de la scène.',
         ],
-        stage,
+        nastyJoe,
       ),
-      p('stage-bassist-arm', ['A bassist raising one arm, backlit.', 'Un bassiste levant un bras, à contre-jour.'], stage),
+      p('stage-bassist-arm', ['A bassist raising one arm, backlit.', 'Un bassiste levant un bras, à contre-jour.'], nastyJoe),
       p(
         'stage-embrace',
         ['Two musicians embracing on stage in blue light.', 'Deux musiciens s’étreignant sur scène dans une lumière bleue.'],
-        stage,
+        nastyJoe,
       ),
       p(
         'stage-leap',
         ['A guitarist in mid-air, lit by a blaze of warm light.', 'Un guitariste en plein vol, éclairé par une flambée de lumière chaude.'],
-        stage,
+        fragile,
       ),
       p(
         'stage-shout',
         ['A singer shouting into the microphone in warm light.', 'Un chanteur criant dans le micro, dans une lumière chaude.'],
-        stage,
+        fragile,
       ),
       p(
         'stage-guitarist-bent',
         ['A guitarist bent over his instrument in front of the drum kit.', 'Un guitariste penché sur son instrument devant la batterie.'],
-        stage,
+        fragile,
       ),
       p(
         'stage-from-below',
         ['A guitarist seen from below, one foot on the edge of the stage.', 'Un guitariste vu d’en bas, un pied au bord de la scène.'],
-        stage,
+        fragile,
       ),
       p(
         'stage-pale-bass',
         ['A bassist with a pale bass guitar in blue-white light.', 'Un bassiste et sa basse claire dans une lumière bleutée.'],
-        stage,
+        fragile,
       ),
       p(
         'stage-red-guitar',
@@ -951,48 +966,48 @@ export const photoSeries: PhotoSeries[] = [
           'A guitarist in a white shirt with a red guitar, alone in a pool of light.',
           'Un guitariste en chemise blanche avec une guitare rouge, seul dans un halo de lumière.',
         ],
-        stage,
+        fragile,
       ),
       p(
         'stage-cap-backlit',
         ['A guitarist in a cap, backlit by white light.', 'Un guitariste en casquette, à contre-jour d’une lumière blanche.'],
-        stage,
+        fragile,
       ),
       p(
         'stage-crowd-surf',
         ['A crowd-surfer carried above the audience’s raised hands.', 'Un slammeur porté au-dessus des mains levées du public.'],
-        stage,
+        fragile,
       ),
       p(
         'stage-two-guitarists',
         ['Two guitarists side by side under warm spotlights.', 'Deux guitaristes côte à côte sous des projecteurs chauds.'],
-        stage,
+        fragile,
       ),
       p(
         'stage-looking-up',
         ['A singer in a white T-shirt looking up, alone in the dark.', 'Un chanteur en t-shirt blanc levant les yeux, seul dans le noir.'],
-        stage,
+        fragile,
       ),
       p(
         'stage-in-the-crowd',
         ['A singer standing in the middle of the crowd, head tilted back.', 'Un chanteur debout au milieu du public, la tête renversée.'],
-        stage,
+        fragile,
       ),
       p(
         'stage-red-column',
         ['A glowing red column on a dark, empty stage.', 'Une colonne rouge lumineuse sur une scène sombre et vide.'],
-        stage,
+        pamela,
       ),
       p(
         'stage-blue-singer',
         ['A singer lit in deep blue, eyes closed at the microphone.', 'Un chanteur éclairé d’un bleu profond, les yeux fermés au micro.'],
-        stage,
+        pamela,
       ),
-      p('stage-red-dance', ['A musician dancing on a red-lit stage.', 'Un musicien dansant sur une scène baignée de rouge.'], stage),
+      p('stage-red-dance', ['A musician dancing on a red-lit stage.', 'Un musicien dansant sur une scène baignée de rouge.'], pamela),
       p(
         'stage-red-letters',
         ['A guitarist in silhouette against giant red letters.', 'Un guitariste en silhouette devant des lettres rouges géantes.'],
-        stage,
+        pamela,
       ),
       p(
         'stage-red-drummer',
@@ -1000,34 +1015,34 @@ export const photoSeries: PhotoSeries[] = [
           'A drummer behind his kit, giant red letters behind him.',
           'Un batteur derrière sa batterie, des lettres rouges géantes derrière lui.',
         ],
-        stage,
+        pamela,
       ),
-      p('stage-red-singer', ['A singer at the microphone in red light.', 'Une chanteuse au micro dans une lumière rouge.'], stage),
+      p('stage-red-singer', ['A singer at the microphone in red light.', 'Une chanteuse au micro dans une lumière rouge.'], pamela),
       p(
         'stage-from-behind',
         ['Musicians seen from behind, facing the stage lights.', 'Des musiciens vus de dos, face aux lumières de la scène.'],
-        stage,
+        pamela,
       ),
       p(
         'stage-keyboards-blue',
         ['Two musicians at their keyboards in blue light.', 'Deux musiciens à leurs claviers dans une lumière bleue.'],
-        stage,
+        pamela,
       ),
       p(
         'stage-red-microphone',
         ['A guitarist singing at the microphone in red light.', 'Un guitariste chantant au micro dans une lumière rouge.'],
-        stage,
+        pamela,
       ),
       p(
         'stage-hand-raised',
         ['A musician raising a hand in front of giant red letters.', 'Un musicien levant la main devant des lettres rouges géantes.'],
-        stage,
+        pamela,
       ),
-      p('stage-red-band', ['A band playing in saturated red light.', 'Un groupe jouant dans une lumière rouge saturée.'], stage),
+      p('stage-red-band', ['A band playing in saturated red light.', 'Un groupe jouant dans une lumière rouge saturée.'], pamela),
       p(
         'stage-white-shaft',
         ['A singer caught in a single shaft of white light.', 'Un chanteur saisi dans un unique rai de lumière blanche.'],
-        stage,
+        pamela,
       ),
       p(
         'stage-side-view',
@@ -1035,7 +1050,7 @@ export const photoSeries: PhotoSeries[] = [
           'A band on stage seen from the side, a figure in silhouette in front.',
           'Un groupe sur scène vu de côté, une silhouette au premier plan.',
         ],
-        stage,
+        pamela,
       ),
       p(
         'stage-white-jacket',
@@ -1043,12 +1058,12 @@ export const photoSeries: PhotoSeries[] = [
           'A grey-haired guitarist in a white jacket under blue spotlights.',
           'Un guitariste aux cheveux gris en veste blanche sous des projecteurs bleus.',
         ],
-        stage,
+        wampas,
       ),
       p(
         'stage-pink-shout',
         ['A singer shouting into the microphone in pink light.', 'Un chanteur criant dans le micro dans une lumière rose.'],
-        stage,
+        wampas,
       ),
       p(
         'stage-pink-guitar',
@@ -1056,7 +1071,7 @@ export const photoSeries: PhotoSeries[] = [
           'A guitarist with a hollow-body guitar against a pink and red backdrop.',
           'Un guitariste avec une guitare demi-caisse devant un fond rose et rouge.',
         ],
-        stage,
+        wampas,
       ),
       p(
         'stage-smoke-guitarist',
@@ -1064,12 +1079,12 @@ export const photoSeries: PhotoSeries[] = [
           'A guitarist in a cap and scarf, in warm smoky light.',
           'Un guitariste en casquette et foulard, dans une lumière chaude et enfumée.',
         ],
-        stage,
+        wampas,
       ),
       p(
         'stage-mic-stand',
         ['A singer gripping the microphone stand in blue light.', 'Un chanteur agrippé au pied de micro dans une lumière bleue.'],
-        stage,
+        wampas,
       ),
       p(
         'stage-hat-guitarist',
@@ -1077,21 +1092,16 @@ export const photoSeries: PhotoSeries[] = [
           'A guitarist in a hat and fur-collared jacket behind a stage monitor.',
           'Un guitariste en chapeau et veste à col de fourrure derrière un retour de scène.',
         ],
-        stage,
+        wampas,
       ),
-      p(
-        'stage-hat-guitarist-front',
-        ['The same guitarist, facing forward, with a sunburst guitar.', 'Le même guitariste, de face, avec une guitare sunburst.'],
-        stage,
-      ),
-      p('stage-pink-wide', ['A band on a stage washed in pink light.', 'Un groupe sur une scène baignée de lumière rose.'], stage),
+      p('stage-pink-wide', ['A band on a stage washed in pink light.', 'Un groupe sur une scène baignée de lumière rose.'], wampas),
       p(
         'stage-white-guitar',
         [
           'A guitarist in a hat bending over a white guitar, in blue light.',
           'Un guitariste en chapeau penché sur une guitare blanche, dans une lumière bleue.',
         ],
-        stage,
+        youngerSpirit,
       ),
       p(
         'stage-confetti',
@@ -1099,27 +1109,27 @@ export const photoSeries: PhotoSeries[] = [
           'A guitarist on a smoky stage scattered with confetti, in bright white light.',
           'Un guitariste sur une scène enfumée jonchée de confettis, dans une lumière blanche éclatante.',
         ],
-        stage,
+        youngerSpirit,
       ),
       p(
         'stage-bass-sunglasses',
         ['A bassist in a hat and sunglasses, in warm light.', 'Un bassiste en chapeau et lunettes de soleil, dans une lumière chaude.'],
-        stage,
+        youngerSpirit,
       ),
       p(
         'stage-drummer-blue',
         ['A drummer behind his kit in blue light.', 'Un batteur derrière sa batterie dans une lumière bleue.'],
-        stage,
+        youngerSpirit,
       ),
       p(
         'stage-bass-beam',
         ['A bassist in a hat standing in a pale beam of light.', 'Un bassiste en chapeau debout dans un pâle faisceau de lumière.'],
-        stage,
+        youngerSpirit,
       ),
       p(
         'stage-bass-cold',
         ['A bassist in a cap, in cold blue light.', 'Un bassiste en casquette, dans une lumière bleue et froide.'],
-        stage,
+        youngerSpirit,
       ),
       p(
         'stage-neck-raised',
@@ -1127,7 +1137,7 @@ export const photoSeries: PhotoSeries[] = [
           'A guitarist seen from below raising his guitar neck, backlit.',
           'Un guitariste vu d’en bas levant le manche de sa guitare, à contre-jour.',
         ],
-        stage,
+        youngerSpirit,
       ),
       p(
         'stage-haze',
@@ -1135,17 +1145,17 @@ export const photoSeries: PhotoSeries[] = [
           'A guitarist in a cap and sunglasses with a white guitar, in warm haze.',
           'Un guitariste en casquette et lunettes de soleil avec une guitare blanche, dans une brume chaude.',
         ],
-        stage,
+        youngerSpirit,
       ),
       p(
         'stage-cymbals',
         ['A drummer framed by his cymbals in blue light.', 'Un batteur encadré par ses cymbales dans une lumière bleue.'],
-        stage,
+        youngerSpirit,
       ),
       p(
         'stage-laughing',
         ['A guitarist in a hat laughing, his face edged with light.', 'Un guitariste en chapeau qui rit, le visage souligné de lumière.'],
-        stage,
+        sheriff,
       ),
       p(
         'stage-crouching-singer',
@@ -1153,12 +1163,12 @@ export const photoSeries: PhotoSeries[] = [
           'A singer crouching and gripping the microphone, in blue light.',
           'Un chanteur accroupi, agrippé au micro, dans une lumière bleue.',
         ],
-        stage,
+        sheriff,
       ),
       p(
         'stage-lettered-drum',
         ['A drummer behind a kit with a lettered bass drum.', 'Un batteur derrière une batterie à la grosse caisse lettrée.'],
-        stage,
+        sheriff,
       ),
       p(
         'stage-stickers',
@@ -1166,7 +1176,7 @@ export const photoSeries: PhotoSeries[] = [
           'Close-up of a bass guitar covered in stickers, in dim blue light.',
           'Gros plan sur une basse couverte d’autocollants, dans une faible lumière bleue.',
         ],
-        stage,
+        sheriff,
       ),
       p(
         'stage-edge-light',
@@ -1174,21 +1184,21 @@ export const photoSeries: PhotoSeries[] = [
           'A guitarist in a hat bent over his instrument, outlined by a thin light.',
           'Un guitariste en chapeau penché sur son instrument, souligné d’un mince filet de lumière.',
         ],
-        stage,
+        sheriff,
       ),
       p(
         'stage-yellow-red',
         ['A guitarist in a hat lit in yellow and red.', 'Un guitariste en chapeau éclairé de jaune et de rouge.'],
-        stage,
+        sheriff,
       ),
-      p('stage-red-only', ['A guitarist lit only by a red light.', 'Un guitariste éclairé par une seule lumière rouge.'], stage),
+      p('stage-red-only', ['A guitarist lit only by a red light.', 'Un guitariste éclairé par une seule lumière rouge.'], sheriff),
       p(
         'stage-red-drumstick',
         [
           'A drummer’s face and raised stick caught in red light.',
           'Le visage d’un batteur et sa baguette levée, saisis dans une lumière rouge.',
         ],
-        stage,
+        sheriff,
       ),
       p(
         'stage-close-singer',
@@ -1196,7 +1206,7 @@ export const photoSeries: PhotoSeries[] = [
           'Close-up of a grey-haired singer, microphone to his mouth, in blue light.',
           'Gros plan sur un chanteur aux cheveux gris, micro aux lèvres, dans une lumière bleue.',
         ],
-        stage,
+        sheriff,
       ),
       p(
         'stage-smiling',
@@ -1204,25 +1214,20 @@ export const photoSeries: PhotoSeries[] = [
           'A smiling guitarist seen from below, another musician behind him.',
           'Un guitariste souriant vu d’en bas, un autre musicien derrière lui.',
         ],
-        stage,
+        sheriff,
       ),
       p(
         'stage-stare',
         ['A musician staring into the camera in dim green light.', 'Un musicien fixant l’objectif dans une faible lumière verte.'],
-        stage,
+        sheriff,
       ),
-      p('stage-red-smoke', ['A guitarist outlined in red smoke.', 'Un guitariste dessiné par une fumée rouge.'], stage),
-      p(
-        'stage-high-kick',
-        ['A guitarist kicking one leg high under the stage lights.', 'Un guitariste lançant une jambe haut sous les lumières de la scène.'],
-        stage,
-      ),
+      p('stage-red-smoke', ['A guitarist outlined in red smoke.', 'Un guitariste dessiné par une fumée rouge.'], sheriff),
     ],
   },
   {
     id: 'fireworks',
     title: { en: 'Fireworks', fr: 'Feu d’artifice' },
-    period: { en: 'One night', fr: 'Un soir' },
+    place: { en: 'Location not specified', fr: 'Lieu non précisé' },
     intro: {
       en: 'Long exposures of a fireworks display: trails, bursts and branches of light.',
       fr: 'Des poses longues d’un feu d’artifice : traînées, éclats et ramures de lumière.',
@@ -1231,45 +1236,45 @@ export const photoSeries: PhotoSeries[] = [
       p(
         'fireworks-burst',
         ['Small fireworks bursting in a black sky.', 'De petits feux d’artifice éclatant dans un ciel noir.'],
-        fireworks,
+        troyes,
       ),
       p(
         'fireworks-red-trails',
         ['Red firework trails filling the whole frame.', 'Des traînées de feu d’artifice rouges qui emplissent tout le cadre.'],
-        fireworks,
+        troyes,
       ),
       p(
         'fireworks-fountains',
         ['Red fountains of sparks rising in the dark.', 'Des fontaines d’étincelles rouges jaillissant dans le noir.'],
-        fireworks,
+        troyes,
       ),
       p(
         'fireworks-crowd',
         ['Red fireworks above the silhouettes of a crowd.', 'Des feux d’artifice rouges au-dessus des silhouettes d’une foule.'],
-        fireworks,
+        troyes,
       ),
       p(
         'fireworks-green-red',
         ['Green and red bursts beside a rising trail.', 'Des éclats verts et rouges à côté d’une traînée montante.'],
-        fireworks,
+        troyes,
       ),
       p(
         'fireworks-green-branches',
         ['Green firework trails branching like a tree.', 'Des traînées vertes de feu d’artifice ramifiées comme un arbre.'],
-        fireworks,
+        troyes,
       ),
       p(
         'fireworks-rockets',
         ['Orange rocket trails rising through falling sparks.', 'Des traînées de fusées orange montant à travers une pluie d’étincelles.'],
-        fireworks,
+        troyes,
       ),
-      p('fireworks-violet', ['A pale firework burst with violet streaks.', 'Un éclat de feu d’artifice pâle strié de violet.'], fireworks),
+      p('fireworks-violet', ['A pale firework burst with violet streaks.', 'Un éclat de feu d’artifice pâle strié de violet.'], troyes),
     ],
   },
   {
     id: 'alps',
     title: { en: 'High valley', fr: 'Haute vallée' },
-    period: { en: 'August 2018', fr: 'Août 2018' },
+    place: { en: nevache[0], fr: nevache[1] },
     intro: {
       en: 'The Clarée valley above Névache. Rock, larch, water and weather.',
       fr: 'La vallée de la Clarée au-dessus de Névache. Roche, mélèzes, eau et météo.',
@@ -1385,7 +1390,7 @@ export const photoSeries: PhotoSeries[] = [
   {
     id: 'aquarium',
     title: { en: 'Blue rooms', fr: 'Salles bleues' },
-    period: { en: 'July 2020', fr: 'Juillet 2020' },
+    place: { en: aquarium[0], fr: aquarium[1] },
     intro: {
       en: 'An afternoon behind glass: drifting jellyfish, anemones, fish in borrowed light.',
       fr: 'Un après-midi derrière la vitre : méduses à la dérive, anémones, poissons dans une lumière d’emprunt.',
@@ -1394,19 +1399,19 @@ export const photoSeries: PhotoSeries[] = [
       p(
         'jellyfish',
         ['Comb jellies glowing in deep blue water.', 'Des cténophores lumineux dans une eau bleu profond.'],
-        aquarium,
+        laRochelle,
         '2020-07',
       ),
       p(
         'aquarium-red-fish',
         ['Two red fish swimming above coral.', 'Deux poissons rouges nageant au-dessus du corail.'],
-        aquarium,
+        laRochelle,
         '2020-07',
       ),
       p(
         'anemone',
         ['Purple sea anemone tentacles in close-up.', 'Gros plan sur les tentacules violets d’une anémone de mer.'],
-        aquarium,
+        laRochelle,
         '2020-07',
       ),
       p(
@@ -1415,7 +1420,7 @@ export const photoSeries: PhotoSeries[] = [
           'A spotted fish swimming just below the surface, in pale blue water.',
           'Un poisson tacheté nageant juste sous la surface, dans une eau bleu pâle.',
         ],
-        aquarium,
+        laRochelle,
         '2020-07',
       ),
       p(
@@ -1424,7 +1429,7 @@ export const photoSeries: PhotoSeries[] = [
           'A pink jellyfish trailing long tentacles in electric blue light.',
           'Une méduse rose aux longs filaments, dans une lumière bleu électrique.',
         ],
-        aquarium,
+        laRochelle,
         '2020-07',
       ),
     ],
@@ -1432,7 +1437,7 @@ export const photoSeries: PhotoSeries[] = [
   {
     id: 'skate',
     title: { en: 'Skatepark', fr: 'Skatepark' },
-    period: { en: 'June — July 2018', fr: 'Juin — juillet 2018' },
+    place: { en: skatepark[0], fr: skatepark[1] },
     intro: {
       en: 'Summer sessions on concrete: ledges, grinds and a few seconds in the air.',
       fr: 'Des sessions d’été sur le béton : rebords, grinds et quelques secondes en l’air.',
