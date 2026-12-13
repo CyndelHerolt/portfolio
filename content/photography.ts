@@ -53,7 +53,7 @@ export const photoSeries: PhotoSeries[] = [
   {
     id: 'japan',
     title: { en: 'Summer in Japan', fr: 'Un été au Japon' },
-    place: { en: 'Japan', fr: 'Japon' },
+    place: { en: japan[0], fr: japan[1] },
     intro: {
       en: 'Wires, lanterns, steel lattices and shrine gates. Three weeks of looking up, from Tokyo to Osaka.',
       fr: 'Des câbles, des lanternes, des structures d’acier et des portiques. Trois semaines à lever les yeux, de Tokyo à Osaka.',
@@ -675,7 +675,7 @@ export const photoSeries: PhotoSeries[] = [
   {
     id: 'malta',
     title: { en: 'Limestone', fr: 'Calcaire' },
-    place: { en: 'Malta', fr: 'Malte' },
+    place: { en: malta[0], fr: malta[1] },
     intro: {
       en: 'Malta in summer: honey-coloured stone, closed balconies, a sea that never quite ends.',
       fr: 'Malte en été : la pierre couleur miel, les balcons fermés, une mer qui ne finit jamais vraiment.',
@@ -1227,7 +1227,7 @@ export const photoSeries: PhotoSeries[] = [
   {
     id: 'fireworks',
     title: { en: 'Fireworks', fr: 'Feu d’artifice' },
-    place: { en: 'Location not specified', fr: 'Lieu non précisé' },
+    place: { en: troyes[0], fr: troyes[1] },
     intro: {
       en: 'Long exposures of a fireworks display: trails, bursts and branches of light.',
       fr: 'Des poses longues d’un feu d’artifice : traînées, éclats et ramures de lumière.',
@@ -1390,7 +1390,7 @@ export const photoSeries: PhotoSeries[] = [
   {
     id: 'aquarium',
     title: { en: 'Blue rooms', fr: 'Salles bleues' },
-    place: { en: aquarium[0], fr: aquarium[1] },
+    place: { en: laRochelle[0], fr: laRochelle[1] },
     intro: {
       en: 'An afternoon behind glass: drifting jellyfish, anemones, fish in borrowed light.',
       fr: 'Un après-midi derrière la vitre : méduses à la dérive, anémones, poissons dans une lumière d’emprunt.',
