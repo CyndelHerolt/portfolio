@@ -1,0 +1,31 @@
+# Dependencies and build output
+node_modules
+.nuxt
+.output
+.data
+.nitro
+.cache
+dist
+
+# Tests
+coverage
+playwright-report
+test-results
+blob-report
+
+# Original, full-resolution images: kept out of the repository.
+# Only the optimised derivatives in public/images are committed.
+assets-src/web
+assets-src/local
+assets-src/photos
+assets-src/screens
+
+# Environment and editors
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
+*.log

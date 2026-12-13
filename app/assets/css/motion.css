@@ -1,0 +1,95 @@
+/*
+ * Motion. Elements are only hidden once the reveal plugin has marked them
+ * `is-pending`, which it does only for elements below the fold: content is
+ * readable without scripts, and what is on screen at load is never held back.
+ * Reduced motion disables every transform and keeps a simple, instant state change.
+ */
+[data-reveal].is-pending {
+  opacity: 0;
+  transform: translateY(1.25rem);
+  transition:
+    opacity 700ms var(--ease-out),
+    transform 700ms var(--ease-out);
+  transition-delay: calc(var(--reveal-index, 0) * 60ms);
+}
+
+/*
+ * Editorial mask: a paper-coloured veil withdraws downwards. The veil is a
+ * pseudo-element rather than a clip-path on the element itself, because a
+ * clipped target never reports as intersecting to IntersectionObserver.
+ */
+[data-reveal='mask'].is-pending {
+  position: relative;
+  opacity: 1;
+  transform: none;
+}
+
+[data-reveal='mask'].is-pending::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  z-index: 2;
+  background: var(--paper);
+  transform-origin: bottom;
+  transition: transform 900ms var(--ease-in-out);
+  transition-delay: calc(var(--reveal-index, 0) * 60ms);
+  pointer-events: none;
+}
+
+[data-reveal].is-pending.is-revealed {
+  opacity: 1;
+  transform: none;
+}
+
+[data-reveal='mask'].is-pending.is-revealed::after {
+  transform: scaleY(0);
+}
+
+/* Page change: a short cross-fade with a slight vertical shift, like turning a page. */
+::view-transition-old(root) {
+  animation: 260ms var(--ease-in-out) both page-out;
+}
+
+::view-transition-new(root) {
+  animation: 420ms var(--ease-out) both page-in;
+}
+
+@keyframes page-out {
+  to {
+    opacity: 0;
+    transform: translateY(-0.75rem);
+  }
+}
+
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+    transition-delay: 0ms !important;
+  }
+
+  [data-reveal].is-pending {
+    opacity: 1;
+    transform: none;
+  }
+
+  [data-reveal='mask'].is-pending::after {
+    display: none;
+  }
+
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

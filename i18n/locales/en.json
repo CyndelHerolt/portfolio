@@ -1,0 +1,187 @@
+{
+  "a11y": {
+    "skip": "Skip to content",
+    "mainNav": "Main navigation",
+    "home": "Cyndel Herolt, home",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "switchTo": "Read this page in English",
+    "external": "opens in a new tab"
+  },
+  "nav": {
+    "work": "Work",
+    "about": "About",
+    "photography": "Photography",
+    "contact": "Contact",
+    "resume": "Résumé"
+  },
+  "theme": {
+    "label": "Colour theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "Auto",
+    "switchTo": "Switch to {theme} theme"
+  },
+  "hero": {
+    "eyebrow": "Portfolio — Edition 2026",
+    "titleLine1": "Full-Stack",
+    "titleLine2": "Web Developer.",
+    "intro": "I build web applications with Symfony, Vue.js and Nuxt, bringing a visual designer’s eye to software development.",
+    "location": "Based in France.",
+    "availability": "Open to international opportunities.",
+    "ctaWork": "Explore my work",
+    "ctaResume": "View résumé",
+    "figure": "Fig. 01",
+    "photoCaption": "At a concert, in black and white.",
+    "photoAlt": "Cyndel Herolt at a concert, in glasses and a denim jacket, chin resting on one hand, stage lights behind. Black-and-white photograph framed by a torn-paper collage.",
+    "facts": {
+      "experience": "Building production software since 2022",
+      "stack": "Symfony · API Platform · Vue.js · Nuxt",
+      "languages": "French, English (C1)"
+    }
+  },
+  "home": {
+    "workTitle": "Selected work",
+    "workIntro": "Applications used by a whole university institute, and the design practice behind them.",
+    "allWork": "All projects",
+    "aboutTitle": "About",
+    "aboutLede": "I came to code through images.",
+    "aboutBody": "Graphic design and photography came first. After a career change, I went back to university for a multimedia degree, and development caught me there. Since 2022 I have been building the applications of the IUT de Troyes: first as an apprentice, today as the developer who started and leads UniServices.",
+    "aboutMore": "Read the full story",
+    "expertiseTitle": "Expertise",
+    "expertiseIntro": "Four areas, one way of working: understand the need, structure it, then make it clear.",
+    "experienceTitle": "Experience",
+    "photoTitle": "Photography",
+    "photoIntro": "The practice that taught me to look. A short selection; the rest has its own page.",
+    "photoMore": "See the photographs",
+    "contactTitle": "Have something in mind?",
+    "contactTitle2": "Let’s talk."
+  },
+  "work": {
+    "title": "Work",
+    "intro": "Case studies of the projects I designed and built, with a clear line between my work and the team’s.",
+    "caseStudy": "Read the case study",
+    "role": "Role",
+    "stack": "Stack",
+    "year": "Year",
+    "category": "Category",
+    "kinds": {
+      "professional": "Professional",
+      "design": "Design",
+      "personal": "Personal"
+    }
+  },
+  "project": {
+    "back": "All projects",
+    "contents": "Contents",
+    "repository": "Repository",
+    "linksLabel": "Links",
+    "live": "Live site",
+    "next": "Next project",
+    "projectScope": "The project",
+    "teamScope": "The team",
+    "myScope": "My contributions",
+    "decision": {
+      "context": "Context",
+      "choice": "Choice",
+      "tradeoff": "Trade-off"
+    },
+    "before": "Before",
+    "after": "After",
+    "desktop": "Desktop",
+    "mobile": "Mobile",
+    "illustration": "Illustration",
+    "mine": "Created by me",
+    "noScreenshots": "UniServices handles personal data and is an internal tool, so this page shows architecture rather than screenshots."
+  },
+  "about": {
+    "title": "About",
+    "lede": "Developer by trade, image-maker by training. I build software that people use every day, and I care about how it reads.",
+    "portraitCaption": "teamLab Borderless, Tokyo, 2025.",
+    "storyTitle": "The long way round",
+    "skillsTitle": "Skills",
+    "skillsCore": "Daily, in professional work",
+    "skillsFamiliar": "Used in projects and studies",
+    "educationTitle": "Education",
+    "certificationsTitle": "Certification",
+    "languagesTitle": "Languages",
+    "builtWith": "This site is built with Nuxt 4, TypeScript and Nuxt i18n. Those tools are listed here, not in my skills, unless I use them at work."
+  },
+  "photography": {
+    "title": "Photography",
+    "lede": "I photograph structure and light: lattices, wires, bones, stone, stages, light trails. Eight series, shot over the years with whatever camera I had at the time.",
+    "series": "Series",
+    "count": "{count} photograph | {count} photographs",
+    "open": "Open photograph: {alt}",
+    "instagram": "More on Instagram"
+  },
+  "lightbox": {
+    "label": "Photograph viewer",
+    "close": "Close",
+    "previous": "Previous photograph",
+    "next": "Next photograph",
+    "position": "{current} of {total}",
+    "hint": "Use arrow keys to navigate, Escape to close."
+  },
+  "contact": {
+    "title": "Contact",
+    "lede": "The simplest way to reach me is by e-mail. I read everything and reply within a few days.",
+    "email": "E-mail",
+    "copy": "Copy address",
+    "copied": "Address copied to clipboard",
+    "copyFailed": "Copy failed; the address is {email}",
+    "elsewhere": "Elsewhere",
+    "resume": "Résumé (PDF)",
+    "availability": "Based in France, open to international opportunities and relocation."
+  },
+  "resume": {
+    "title": "Résumé",
+    "lede": "The essentials, in a format that prints well and reads well in applicant tracking systems. Also available as a PDF, in English and in French.",
+    "downloadEn": "Download PDF (English)",
+    "downloadFr": "Download PDF (French)",
+    "print": "Print",
+    "summaryTitle": "Profile",
+    "summary": "Full-stack web developer with four years of experience on production applications at a French university institute. I initiated and lead UniServices, a modular Symfony, API Platform and Vue.js suite, from architecture to code review. Trained in graphic design and photography, which shows in how I design interfaces.",
+    "experienceTitle": "Experience",
+    "projectsTitle": "Selected projects",
+    "skillsTitle": "Skills",
+    "educationTitle": "Education",
+    "languagesTitle": "Languages",
+    "present": "present"
+  },
+  "legal": {
+    "title": "Legal notice"
+  },
+  "footer": {
+    "colophon": "Set in Instrument Sans, Instrument Serif and IBM Plex Mono. Built with Nuxt. No cookies, no tracking.",
+    "legal": "Legal notice",
+    "rights": "All photographs © Cyndel Herolt.",
+    "top": "Back to top"
+  },
+  "error": {
+    "code": "Error {code}",
+    "notFoundTitle": "This page is out of frame.",
+    "notFoundBody": "The address may have changed, or the page never existed. Everything else is still here.",
+    "genericTitle": "Something went wrong.",
+    "home": "Back to the home page"
+  },
+  "seo": {
+    "ogAlt": "Cyndel Herolt, Full-Stack Web Developer: Symfony, API Platform, Vue.js, Nuxt.",
+    "ogProjectAlt": "Case study: {title}, by Cyndel Herolt.",
+    "homeTitle": "Cyndel Herolt — Full-Stack Web Developer (Symfony, Vue.js, Nuxt)",
+    "homeDescription": "Cyndel Herolt is a full-stack web developer based in France, building applications with PHP, Symfony, API Platform, Vue.js and Nuxt, with a background in graphic design and photography.",
+    "workTitle": "Work",
+    "workDescription": "Case studies by Cyndel Herolt: UniServices, a modular Symfony and Vue.js university suite, UniFolio, and graphic design work.",
+    "aboutTitle": "About",
+    "aboutDescription": "From graphic design and photography to full-stack development: the path, skills and education of Cyndel Herolt.",
+    "photographyTitle": "Photography",
+    "photographyDescription": "Photographs by Cyndel Herolt: Japan, a palaeontology gallery, Malta, concerts, fireworks, the Alps, an aquarium and a skatepark.",
+    "contactTitle": "Contact",
+    "contactDescription": "Contact Cyndel Herolt, full-stack web developer based in France and open to international opportunities.",
+    "resumeTitle": "Résumé",
+    "resumeDescription": "Résumé of Cyndel Herolt, full-stack web developer: experience, projects, skills and education. PDF in English and French.",
+    "legalTitle": "Legal notice",
+    "legalDescription": "Legal notice and privacy information for cyndelherolt.fr."
+  }
+}

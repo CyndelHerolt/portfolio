@@ -1,0 +1,2405 @@
+{
+  "portrait": {
+    "width": 5793,
+    "height": 2897,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "240ee9850a"
+  },
+  "hero-portrait": {
+    "width": 1086,
+    "height": 1448,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1086
+    ],
+    "fingerprint": "2baf26a378"
+  },
+  "design-jpo-welcome": {
+    "width": 6052,
+    "height": 4280,
+    "color": "#683878",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "77ec9c26aa"
+  },
+  "design-jpo-map": {
+    "width": 3520,
+    "height": 4978,
+    "color": "#f8f8f8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "e3d28e00e9"
+  },
+  "design-jpo-stand": {
+    "width": 7914,
+    "height": 11812,
+    "color": "#683878",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "3f74485cac"
+  },
+  "design-jpo-social": {
+    "width": 5669,
+    "height": 2976,
+    "color": "#f8f8f8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "87e664cc0d"
+  },
+  "design-green-bees": {
+    "width": 4932,
+    "height": 6908,
+    "color": "#c8e8f8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "0975ff9302"
+  },
+  "design-green-mowing": {
+    "width": 4998,
+    "height": 6974,
+    "color": "#c8e8f8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "e57a628743"
+  },
+  "design-green-herbs": {
+    "width": 4998,
+    "height": 6974,
+    "color": "#c8e8f8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "fdc7be49a6"
+  },
+  "design-green-fruit": {
+    "width": 4998,
+    "height": 6974,
+    "color": "#c8e8f8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "5bdc9eb9de"
+  },
+  "design-graduation-poster": {
+    "width": 1587,
+    "height": 2245,
+    "color": "#f8f8f8",
+    "widths": [
+      480,
+      960,
+      1587
+    ],
+    "fingerprint": "c628ae3e40"
+  },
+  "design-graduation-invite": {
+    "width": 1414,
+    "height": 2000,
+    "color": "#f8f8f8",
+    "widths": [
+      480,
+      960,
+      1414
+    ],
+    "fingerprint": "e90bb5fb81"
+  },
+  "design-graduation-banner": {
+    "width": 1000,
+    "height": 277,
+    "color": "#f8f8f8",
+    "widths": [
+      480,
+      960,
+      1000
+    ],
+    "fingerprint": "2aa889e9ca"
+  },
+  "design-greetings-mockup": {
+    "width": 3000,
+    "height": 2000,
+    "color": "#e8c8b8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "8f762cec2f"
+  },
+  "design-gmp-immersion": {
+    "width": 1414,
+    "height": 2000,
+    "color": "#082828",
+    "widths": [
+      480,
+      960,
+      1414
+    ],
+    "fingerprint": "abdd205e39"
+  },
+  "design-gmp-afterwork": {
+    "width": 2340,
+    "height": 3307,
+    "color": "#f8f8f8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "0cc3b06fed"
+  },
+  "tokyo-skytree": {
+    "width": 3590,
+    "height": 4488,
+    "color": "#183848",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "00d98497f4"
+  },
+  "tokyo-canal-modern": {
+    "width": 1865,
+    "height": 2797,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "fb2fd0d5a6"
+  },
+  "tokyo-canal-evening": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "6859b8f5ed"
+  },
+  "tokyo-canal-reflections": {
+    "width": 1843,
+    "height": 2765,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1360
+    ],
+    "fingerprint": "8b4813f306"
+  },
+  "tokyo-pagoda-tiers": {
+    "width": 2391,
+    "height": 3187,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "b94bd3d73b"
+  },
+  "tokyo-temple-eaves": {
+    "width": 1764,
+    "height": 2353,
+    "color": "#08a8c8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "9b9dd7fa8f"
+  },
+  "tokyo-pagoda-red": {
+    "width": 1535,
+    "height": 2047,
+    "color": "#08b8d8",
+    "widths": [
+      480,
+      960,
+      1535
+    ],
+    "fingerprint": "d7df8144fa"
+  },
+  "tokyo-pagoda-tree": {
+    "width": 1489,
+    "height": 2084,
+    "color": "#f8f8f8",
+    "widths": [
+      480,
+      960,
+      1489
+    ],
+    "fingerprint": "bbbf70eb65"
+  },
+  "tokyo-expressway": {
+    "width": 1550,
+    "height": 2171,
+    "color": "#282818",
+    "widths": [
+      480,
+      960,
+      1550
+    ],
+    "fingerprint": "5dece1814f"
+  },
+  "tokyo-shrine-facade": {
+    "width": 1264,
+    "height": 1580,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1264
+    ],
+    "fingerprint": "47393c0c4c"
+  },
+  "tokyo-shrine-steps": {
+    "width": 2884,
+    "height": 3605,
+    "color": "#081818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "5303d9a4d5"
+  },
+  "tokyo-tower-corner": {
+    "width": 2923,
+    "height": 3654,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "97d4b4a72c"
+  },
+  "tokyo-clock-house": {
+    "width": 3905,
+    "height": 4881,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "1a19d381d2"
+  },
+  "tokyo-green-building": {
+    "width": 4000,
+    "height": 5000,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "a74bef821b"
+  },
+  "tokyo-omikuji": {
+    "width": 4000,
+    "height": 5000,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "b63ad72c1d"
+  },
+  "tokyo-tower-trees": {
+    "width": 6120,
+    "height": 7650,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "b7f374a8df"
+  },
+  "tokyo-tower-lattice": {
+    "width": 1962,
+    "height": 2453,
+    "color": "#78b8c8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "06bc3b668f"
+  },
+  "tokyo-tower-street": {
+    "width": 2543,
+    "height": 3390,
+    "color": "#78b8d8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "de5c8b8539"
+  },
+  "yamanaka-lake-trees": {
+    "width": 2986,
+    "height": 3732,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "f1ad42e6cf"
+  },
+  "yamanaka-field": {
+    "width": 3022,
+    "height": 3777,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "167d5a0b71"
+  },
+  "fuji-red": {
+    "width": 3159,
+    "height": 3949,
+    "color": "#c8d8e8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "a6913525a2"
+  },
+  "yamanaka-shore": {
+    "width": 3198,
+    "height": 3998,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "a426dd0cdf"
+  },
+  "japan-shopping-street": {
+    "width": 1001,
+    "height": 1334,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1001
+    ],
+    "fingerprint": "802d37189c"
+  },
+  "japan-baseball": {
+    "width": 2494,
+    "height": 3325,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "bfba3e1eef"
+  },
+  "kyoto-alley": {
+    "width": 3011,
+    "height": 3764,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "3e13a8b015"
+  },
+  "kyoto-wires-street": {
+    "width": 3323,
+    "height": 4154,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "c402102b0e"
+  },
+  "kyoto-path": {
+    "width": 4000,
+    "height": 5000,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "e58f8957b1"
+  },
+  "kyoto-balconies": {
+    "width": 2364,
+    "height": 2955,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "2d6570fa5f"
+  },
+  "kyoto-temple": {
+    "width": 4000,
+    "height": 5000,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "4f2b59b4a3"
+  },
+  "kyoto-temple-gate": {
+    "width": 3833,
+    "height": 4791,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "3966649b5a"
+  },
+  "kyoto-long-street": {
+    "width": 4000,
+    "height": 5000,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "4710572427"
+  },
+  "kyoto-taxi": {
+    "width": 4000,
+    "height": 5000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "6b6f42c725"
+  },
+  "kyoto-pagoda-wires": {
+    "width": 3926,
+    "height": 4908,
+    "color": "#282818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "4843df6115"
+  },
+  "kyoto-spire": {
+    "width": 3931,
+    "height": 4914,
+    "color": "#b8c8d8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "75ccb7325e"
+  },
+  "kyoto-lanterns-names": {
+    "width": 2969,
+    "height": 4454,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "952d93eb61"
+  },
+  "kyoto-lanterns-red": {
+    "width": 3331,
+    "height": 4996,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "7205dfbbf3"
+  },
+  "kyoto-night-street": {
+    "width": 3249,
+    "height": 4548,
+    "color": "#282818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "a72649fc54"
+  },
+  "kyoto-torii": {
+    "width": 4000,
+    "height": 5000,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "e824077dac"
+  },
+  "kyoto-torii-lawn": {
+    "width": 3862,
+    "height": 5407,
+    "color": "#f8f8f8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "2d4b5dadcd"
+  },
+  "kyoto-sake-barrels": {
+    "width": 2717,
+    "height": 3622,
+    "color": "#081808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "698ea21280"
+  },
+  "kyoto-torii-tunnel": {
+    "width": 3844,
+    "height": 4805,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "bd650c3b72"
+  },
+  "kyoto-rooftops": {
+    "width": 3200,
+    "height": 4000,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "59e290e1c8"
+  },
+  "kyoto-orange-fence": {
+    "width": 4000,
+    "height": 5000,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "ad1f1013bc"
+  },
+  "kyoto-hills": {
+    "width": 3040,
+    "height": 3800,
+    "color": "#e8e8e8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "7d15857361"
+  },
+  "japan-scooter": {
+    "width": 3000,
+    "height": 3750,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "b6ed09c6d7"
+  },
+  "settsu-train": {
+    "width": 3162,
+    "height": 3952,
+    "color": "#f8f8f8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "6b63543cf5"
+  },
+  "osaka-tower-street": {
+    "width": 720,
+    "height": 900,
+    "color": "#080808",
+    "widths": [
+      480,
+      720
+    ],
+    "fingerprint": "1505c31578"
+  },
+  "osaka-blue-car": {
+    "width": 1001,
+    "height": 1501,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1001
+    ],
+    "fingerprint": "0b7642db9d"
+  },
+  "osaka-lion-leaves": {
+    "width": 3334,
+    "height": 4168,
+    "color": "#f8f8f8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "45c5736e2a"
+  },
+  "osaka-lion-stage": {
+    "width": 2378,
+    "height": 2973,
+    "color": "#f8f8f8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "bb05dc72ed"
+  },
+  "osaka-stone-lanterns": {
+    "width": 3880,
+    "height": 4850,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "650b896661"
+  },
+  "osaka-monument": {
+    "width": 3865,
+    "height": 4831,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "1f129ca724"
+  },
+  "osaka-stairwell": {
+    "width": 4000,
+    "height": 5000,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "91997f26fb"
+  },
+  "osaka-shinsekai-sign": {
+    "width": 2153,
+    "height": 3229,
+    "color": "#081818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "a432bf51dd"
+  },
+  "osaka-fish-sign": {
+    "width": 720,
+    "height": 900,
+    "color": "#080808",
+    "widths": [
+      480,
+      720
+    ],
+    "fingerprint": "e9533a4be4"
+  },
+  "osaka-crowd": {
+    "width": 2851,
+    "height": 4277,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "94ee9e6972"
+  },
+  "osaka-shooting-gallery": {
+    "width": 720,
+    "height": 900,
+    "color": "#080808",
+    "widths": [
+      480,
+      720
+    ],
+    "fingerprint": "d9b7c4ad69"
+  },
+  "osaka-lantern-float": {
+    "width": 720,
+    "height": 900,
+    "color": "#080808",
+    "widths": [
+      480,
+      720
+    ],
+    "fingerprint": "1c75534ce5"
+  },
+  "osaka-night-tower": {
+    "width": 720,
+    "height": 900,
+    "color": "#080808",
+    "widths": [
+      480,
+      720
+    ],
+    "fingerprint": "d24fa04841"
+  },
+  "paleo-gallery": {
+    "width": 3550,
+    "height": 4437,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "35f0b7b5f8"
+  },
+  "paleo-canine-skull": {
+    "width": 2048,
+    "height": 1638,
+    "color": "#280808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "f2c4f27a9f"
+  },
+  "paleo-primate": {
+    "width": 1638,
+    "height": 2048,
+    "color": "#180808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "2c3bbf43d5"
+  },
+  "paleo-bird": {
+    "width": 1638,
+    "height": 2048,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "88e9d0eb4f"
+  },
+  "paleo-climber": {
+    "width": 1638,
+    "height": 2048,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "144b603f29"
+  },
+  "paleo-turtle": {
+    "width": 1638,
+    "height": 2048,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "e48107cf31"
+  },
+  "paleo-horses": {
+    "width": 1638,
+    "height": 2048,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "7335392289"
+  },
+  "paleo-specimen": {
+    "width": 1638,
+    "height": 2048,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "54951d663d"
+  },
+  "paleo-brains": {
+    "width": 1638,
+    "height": 2048,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "16e4213790"
+  },
+  "paleo-small-skeletons": {
+    "width": 4377,
+    "height": 3502,
+    "color": "#180808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "84213de01b"
+  },
+  "paleo-jar": {
+    "width": 3380,
+    "height": 4225,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "6c4fa5c864"
+  },
+  "paleo-ox-skull": {
+    "width": 4000,
+    "height": 5000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "cd54a69739"
+  },
+  "paleo-strands": {
+    "width": 4000,
+    "height": 5000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "1b27d25e21"
+  },
+  "paleo-ribcage": {
+    "width": 4000,
+    "height": 5000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "80ff435ac3"
+  },
+  "paleo-giant-legs": {
+    "width": 1888,
+    "height": 2360,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "9f1f061e36"
+  },
+  "paleo-foot": {
+    "width": 4000,
+    "height": 5000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "5f568552b5"
+  },
+  "paleo-through-jaws": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#683818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "5f101d257d"
+  },
+  "paleo-teeth": {
+    "width": 2415,
+    "height": 3019,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "c6d580acdb"
+  },
+  "paleo-jaw": {
+    "width": 3336,
+    "height": 4170,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "23e319c961"
+  },
+  "paleo-fossil": {
+    "width": 4942,
+    "height": 3295,
+    "color": "#382818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "1947f055a9"
+  },
+  "paleo-sketching": {
+    "width": 3974,
+    "height": 4968,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "b05818637a"
+  },
+  "paleo-horns": {
+    "width": 1638,
+    "height": 2048,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "e19ea51db1"
+  },
+  "malta-balconies": {
+    "width": 2171,
+    "height": 2714,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "f8731cc405"
+  },
+  "malta-lizard": {
+    "width": 2278,
+    "height": 2848,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "e6c8184203"
+  },
+  "malta-facades": {
+    "width": 2258,
+    "height": 2822,
+    "color": "#b8c8d8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "1d3a2f5ff6"
+  },
+  "malta-waterfront": {
+    "width": 2278,
+    "height": 2848,
+    "color": "#384848",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "c5c5bd754c"
+  },
+  "malta-doorway": {
+    "width": 2504,
+    "height": 3130,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "97389bc667"
+  },
+  "malta-market": {
+    "width": 4108,
+    "height": 2739,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "cfce4d2264"
+  },
+  "malta-blue-sky": {
+    "width": 4035,
+    "height": 2690,
+    "color": "#184848",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "4fb8e15351"
+  },
+  "malta-courtyard": {
+    "width": 2723,
+    "height": 3404,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "cc0595897f"
+  },
+  "malta-sculpture": {
+    "width": 4085,
+    "height": 2723,
+    "color": "#081818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "30118e7b39"
+  },
+  "malta-church": {
+    "width": 2848,
+    "height": 3560,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "1482f55f83"
+  },
+  "malta-sail": {
+    "width": 2276,
+    "height": 2845,
+    "color": "#b89878",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "3887aa576e"
+  },
+  "malta-narrow-sky": {
+    "width": 2684,
+    "height": 3355,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "f5c296e7c6"
+  },
+  "gozo-cliffs": {
+    "width": 4272,
+    "height": 2848,
+    "color": "#385858",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "07ab50a3a6"
+  },
+  "gozo-sea-caves": {
+    "width": 2278,
+    "height": 2848,
+    "color": "#c8c8c8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "9bbf2ca096"
+  },
+  "malta-cliff-fort": {
+    "width": 2278,
+    "height": 2848,
+    "color": "#b8c8c8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "8ff43c2c07"
+  },
+  "gozo-wall": {
+    "width": 2848,
+    "height": 3560,
+    "color": "#784818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "0d2f6bfb4d"
+  },
+  "malta-dome": {
+    "width": 2278,
+    "height": 2848,
+    "color": "#688888",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "16c9ced46e"
+  },
+  "gozo-terraces": {
+    "width": 1954,
+    "height": 2442,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "f60d0fe00a"
+  },
+  "gozo-ruins": {
+    "width": 4272,
+    "height": 2848,
+    "color": "#688888",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "f523e998f0"
+  },
+  "gozo-walls-sea": {
+    "width": 4141,
+    "height": 2761,
+    "color": "#c8c8b8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "50b9221e4e"
+  },
+  "gozo-lighthouse": {
+    "width": 4272,
+    "height": 2848,
+    "color": "#385858",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "c08acc22bb"
+  },
+  "gozo-shutters": {
+    "width": 2682,
+    "height": 3353,
+    "color": "#583818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "3290e13fe0"
+  },
+  "stage-singer-backlit": {
+    "width": 4000,
+    "height": 2667,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "3d9965ba06"
+  },
+  "stage-keyboard-singer": {
+    "width": 5661,
+    "height": 3774,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "b2a51decc3"
+  },
+  "stage-singer-riser": {
+    "width": 2667,
+    "height": 4000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "f1a7576835"
+  },
+  "stage-bassist-beam": {
+    "width": 2667,
+    "height": 4000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "07d4f097c0"
+  },
+  "stage-drummer-screens": {
+    "width": 5979,
+    "height": 3986,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "d333fe0485"
+  },
+  "stage-guitarist-jump": {
+    "width": 4000,
+    "height": 2667,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "3c698675ad"
+  },
+  "stage-band-arms": {
+    "width": 6000,
+    "height": 4000,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "ef331be190"
+  },
+  "stage-guitar-raised": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#081818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "698e2930c6"
+  },
+  "stage-guitarist-blue": {
+    "width": 3595,
+    "height": 5392,
+    "color": "#081818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "a7b387dee1"
+  },
+  "stage-keyboard-hair": {
+    "width": 2667,
+    "height": 4000,
+    "color": "#081818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "9ed6aeae4e"
+  },
+  "stage-guitarist-silhouette": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "8606a1d3a3"
+  },
+  "stage-bassist-arm": {
+    "width": 3773,
+    "height": 5660,
+    "color": "#081818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "15f63f9f58"
+  },
+  "stage-embrace": {
+    "width": 3316,
+    "height": 4974,
+    "color": "#081818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "30ef140cfd"
+  },
+  "stage-leap": {
+    "width": 3189,
+    "height": 4783,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "5d5b714c7b"
+  },
+  "stage-shout": {
+    "width": 3501,
+    "height": 5252,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "a4fdb7a359"
+  },
+  "stage-guitarist-bent": {
+    "width": 6000,
+    "height": 4000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "36c5e894b2"
+  },
+  "stage-from-below": {
+    "width": 2667,
+    "height": 4000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "1c2f1f58e3"
+  },
+  "stage-pale-bass": {
+    "width": 6000,
+    "height": 4000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "ffdb122822"
+  },
+  "stage-red-guitar": {
+    "width": 3963,
+    "height": 5944,
+    "color": "#081818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "433fcb630b"
+  },
+  "stage-cap-backlit": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "e9341efd3e"
+  },
+  "stage-crowd-surf": {
+    "width": 6000,
+    "height": 4000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "a5184861e2"
+  },
+  "stage-two-guitarists": {
+    "width": 5792,
+    "height": 3861,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "e1e9904e0b"
+  },
+  "stage-looking-up": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "2c23b680d2"
+  },
+  "stage-in-the-crowd": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "1bf759f603"
+  },
+  "stage-red-column": {
+    "width": 3463,
+    "height": 5195,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "7145704102"
+  },
+  "stage-blue-singer": {
+    "width": 6000,
+    "height": 4000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "9dfba8bfd8"
+  },
+  "stage-red-dance": {
+    "width": 2667,
+    "height": 4000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "0c8e1d1eb0"
+  },
+  "stage-red-letters": {
+    "width": 3701,
+    "height": 5552,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "224abdc2a0"
+  },
+  "stage-red-drummer": {
+    "width": 2467,
+    "height": 3700,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "f805b0b9eb"
+  },
+  "stage-red-singer": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "5688fd7618"
+  },
+  "stage-from-behind": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#081818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "33a5f85c7f"
+  },
+  "stage-keyboards-blue": {
+    "width": 3726,
+    "height": 5589,
+    "color": "#081828",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "f414c74b31"
+  },
+  "stage-red-microphone": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "7ed37c18d6"
+  },
+  "stage-hand-raised": {
+    "width": 5119,
+    "height": 3413,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "a813a8eb7d"
+  },
+  "stage-red-band": {
+    "width": 5756,
+    "height": 3837,
+    "color": "#180808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "70e216aa2f"
+  },
+  "stage-white-shaft": {
+    "width": 3741,
+    "height": 5612,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "485a6f723c"
+  },
+  "stage-side-view": {
+    "width": 5614,
+    "height": 3743,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "e0b320b60c"
+  },
+  "stage-white-jacket": {
+    "width": 746,
+    "height": 1118,
+    "color": "#082838",
+    "widths": [
+      480,
+      746
+    ],
+    "fingerprint": "d9adcfaef0"
+  },
+  "stage-pink-shout": {
+    "width": 1774,
+    "height": 2661,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "9cfc4f0ae2"
+  },
+  "stage-pink-guitar": {
+    "width": 2824,
+    "height": 4236,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "a9eb5636ba"
+  },
+  "stage-smoke-guitarist": {
+    "width": 2865,
+    "height": 4297,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "d1a59e1417"
+  },
+  "stage-mic-stand": {
+    "width": 2458,
+    "height": 3686,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "30cd20aaea"
+  },
+  "stage-hat-guitarist": {
+    "width": 2565,
+    "height": 3848,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "bd9515be15"
+  },
+  "stage-hat-guitarist-front": {
+    "width": 2212,
+    "height": 3318,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "0534f1b405"
+  },
+  "stage-pink-wide": {
+    "width": 6000,
+    "height": 4000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "cbc99765cf"
+  },
+  "stage-white-guitar": {
+    "width": 3079,
+    "height": 4618,
+    "color": "#081828",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "cf1886ee68"
+  },
+  "stage-confetti": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#d8d8d8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "fa914f304a"
+  },
+  "stage-bass-sunglasses": {
+    "width": 3958,
+    "height": 2639,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "53187e3ee6"
+  },
+  "stage-drummer-blue": {
+    "width": 6000,
+    "height": 4000,
+    "color": "#081818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "a67e5700f8"
+  },
+  "stage-bass-beam": {
+    "width": 6000,
+    "height": 4000,
+    "color": "#081818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "db1f9bc80f"
+  },
+  "stage-bass-cold": {
+    "width": 2363,
+    "height": 3545,
+    "color": "#081828",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "e8c8b5e9b3"
+  },
+  "stage-neck-raised": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#081828",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "8aed71b817"
+  },
+  "stage-haze": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "3edce0b927"
+  },
+  "stage-cymbals": {
+    "width": 6000,
+    "height": 4000,
+    "color": "#081818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "3cc35ad9a7"
+  },
+  "stage-laughing": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#081818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "8668f6f9ec"
+  },
+  "stage-crouching-singer": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "02aae68e62"
+  },
+  "stage-lettered-drum": {
+    "width": 3583,
+    "height": 5374,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "9943e8d16f"
+  },
+  "stage-stickers": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#081818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "33619750c2"
+  },
+  "stage-edge-light": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "e53ffbe2fa"
+  },
+  "stage-yellow-red": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "684b14a918"
+  },
+  "stage-red-only": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "48e609d2d7"
+  },
+  "stage-red-drumstick": {
+    "width": 3722,
+    "height": 5583,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "14bca76439"
+  },
+  "stage-close-singer": {
+    "width": 2105,
+    "height": 3158,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "c4d1f5ecaa"
+  },
+  "stage-smiling": {
+    "width": 2981,
+    "height": 4471,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "a27f45fb99"
+  },
+  "stage-stare": {
+    "width": 3565,
+    "height": 5348,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "e8834da98d"
+  },
+  "stage-red-smoke": {
+    "width": 5505,
+    "height": 3670,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "1a7d7e52c8"
+  },
+  "stage-high-kick": {
+    "width": 4000,
+    "height": 6000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "3e98c83597"
+  },
+  "fireworks-burst": {
+    "width": 2186,
+    "height": 2734,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "5332dab645"
+  },
+  "fireworks-red-trails": {
+    "width": 3998,
+    "height": 4998,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "027e26eb7f"
+  },
+  "fireworks-fountains": {
+    "width": 3796,
+    "height": 4746,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "6b2e20f80f"
+  },
+  "fireworks-crowd": {
+    "width": 3778,
+    "height": 4722,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "572a8ca414"
+  },
+  "fireworks-green-red": {
+    "width": 3999,
+    "height": 5000,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "1e255fc743"
+  },
+  "fireworks-green-branches": {
+    "width": 2003,
+    "height": 2505,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "390401bdf9"
+  },
+  "fireworks-rockets": {
+    "width": 3301,
+    "height": 4127,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "2b4210beb3"
+  },
+  "fireworks-violet": {
+    "width": 1834,
+    "height": 2293,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "77dfe6d630"
+  },
+  "nevache-lake": {
+    "width": 2278,
+    "height": 2848,
+    "color": "#183838",
+    "widths": [
+      480,
+      960,
+      1360
+    ],
+    "fingerprint": "58d6e7d3fb"
+  },
+  "nevache-peaks": {
+    "width": 2278,
+    "height": 2848,
+    "color": "#081818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "ed6df29ba4"
+  },
+  "nevache-forest": {
+    "width": 2212,
+    "height": 2765,
+    "color": "#080808",
+    "widths": [
+      480,
+      960,
+      1152
+    ],
+    "fingerprint": "dcea112590"
+  },
+  "nevache-chalet": {
+    "width": 4104,
+    "height": 2736,
+    "color": "#182828",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "ae158ba656"
+  },
+  "nevache-eroded": {
+    "width": 2278,
+    "height": 2848,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "63c9f9ee5a"
+  },
+  "nevache-valley": {
+    "width": 4272,
+    "height": 2848,
+    "color": "#f8f8f8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "7f5156e519"
+  },
+  "nevache-ridge": {
+    "width": 2278,
+    "height": 2848,
+    "color": "#081818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "a45b48482e"
+  },
+  "nevache-donkey": {
+    "width": 2278,
+    "height": 2848,
+    "color": "#686848",
+    "widths": [
+      480,
+      960,
+      1360
+    ],
+    "fingerprint": "f7dca068ed"
+  },
+  "nevache-hut": {
+    "width": 4147,
+    "height": 2765,
+    "color": "#584828",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "4807c3fb8c"
+  },
+  "nevache-scree": {
+    "width": 2278,
+    "height": 2848,
+    "color": "#585848",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "e4866c1580"
+  },
+  "nevache-jagged": {
+    "width": 2278,
+    "height": 2848,
+    "color": "#98c8c8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "b6b6c0091e"
+  },
+  "nevache-lake-valley": {
+    "width": 2278,
+    "height": 2848,
+    "color": "#f8f8f8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "6be954cee2"
+  },
+  "nevache-grass": {
+    "width": 2278,
+    "height": 2848,
+    "color": "#484828",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "85c5a32d85"
+  },
+  "nevache-plateau": {
+    "width": 2278,
+    "height": 2848,
+    "color": "#184858",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "b294f0c083"
+  },
+  "nevache-cirque": {
+    "width": 2278,
+    "height": 2848,
+    "color": "#286878",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "e0c79cdbe7"
+  },
+  "jellyfish": {
+    "width": 1405,
+    "height": 1756,
+    "color": "#081848",
+    "widths": [
+      480,
+      960,
+      1405
+    ],
+    "fingerprint": "a019894470"
+  },
+  "aquarium-red-fish": {
+    "width": 1538,
+    "height": 1923,
+    "color": "#082838",
+    "widths": [
+      480,
+      960,
+      1538
+    ],
+    "fingerprint": "5e2561d128"
+  },
+  "anemone": {
+    "width": 1645,
+    "height": 2056,
+    "color": "#381818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "dc6f9a8a3b"
+  },
+  "aquarium-spotted-fish": {
+    "width": 2729,
+    "height": 2047,
+    "color": "#98c8d8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "659f586920"
+  },
+  "aquarium-pink-jellyfish": {
+    "width": 1645,
+    "height": 2056,
+    "color": "#0888f8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "3e1b983d23"
+  },
+  "skate-ledge-slide": {
+    "width": 3517,
+    "height": 2345,
+    "color": "#c8d8e8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "3d5da17c52"
+  },
+  "skate-ollie": {
+    "width": 1497,
+    "height": 2246,
+    "color": "#e8e8e8",
+    "widths": [
+      480,
+      960,
+      1497
+    ],
+    "fingerprint": "7d386ec7b2"
+  },
+  "skate-red-shirt": {
+    "width": 1899,
+    "height": 2848,
+    "color": "#f8f8f8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "1a1842ec56"
+  },
+  "skate-balance": {
+    "width": 1899,
+    "height": 2848,
+    "color": "#d8e8f8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "df82bebe0f"
+  },
+  "skate-airborne": {
+    "width": 1828,
+    "height": 2742,
+    "color": "#181818",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fingerprint": "83fdf38432"
+  }
+}

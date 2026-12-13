@@ -1,0 +1,187 @@
+{
+  "a11y": {
+    "skip": "Aller au contenu",
+    "mainNav": "Navigation principale",
+    "home": "Cyndel Herolt, accueil",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "language": "Langue",
+    "switchTo": "Lire cette page en français",
+    "external": "s’ouvre dans un nouvel onglet"
+  },
+  "nav": {
+    "work": "Projets",
+    "about": "À propos",
+    "photography": "Photographie",
+    "contact": "Contact",
+    "resume": "CV"
+  },
+  "theme": {
+    "label": "Thème de couleur",
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Auto",
+    "switchTo": "Passer au thème {theme}"
+  },
+  "hero": {
+    "eyebrow": "Portfolio — Édition 2026",
+    "titleLine1": "Développeuse",
+    "titleLine2": "web full-stack.",
+    "intro": "Je développe des applications web avec Symfony, Vue.js et Nuxt, en y apportant un regard de designer graphique.",
+    "location": "Basée en France.",
+    "availability": "Ouverte aux opportunités internationales.",
+    "ctaWork": "Découvrir mes projets",
+    "ctaResume": "Voir le CV",
+    "figure": "Fig. 01",
+    "photoCaption": "En concert, en noir et blanc.",
+    "photoAlt": "Cyndel Herolt en concert, lunettes et veste en jean, le menton posé sur la main, les lumières de la scène derrière. Photographie en noir et blanc encadrée d’un collage de papier déchiré.",
+    "facts": {
+      "experience": "Développe des logiciels en production depuis 2022",
+      "stack": "Symfony · API Platform · Vue.js · Nuxt",
+      "languages": "Français, anglais (C1)"
+    }
+  },
+  "home": {
+    "workTitle": "Projets choisis",
+    "workIntro": "Des applications utilisées par tout un institut universitaire, et la pratique graphique qui les accompagne.",
+    "allWork": "Tous les projets",
+    "aboutTitle": "À propos",
+    "aboutLede": "Je suis arrivée au code par l’image.",
+    "aboutBody": "Le graphisme et la photographie sont venus en premier. Après une reconversion, j’ai repris mes études en multimédia, et le développement m’y a rattrapée. Depuis 2022, je construis les applications de l’IUT de Troyes : d’abord en alternance, aujourd’hui comme la développeuse qui a lancé et qui pilote UniServices.",
+    "aboutMore": "Lire le parcours complet",
+    "expertiseTitle": "Expertise",
+    "expertiseIntro": "Quatre domaines, une même manière de travailler : comprendre le besoin, le structurer, puis le rendre clair.",
+    "experienceTitle": "Expérience",
+    "photoTitle": "Photographie",
+    "photoIntro": "La pratique qui m’a appris à regarder. Une courte sélection ; la suite a sa propre page.",
+    "photoMore": "Voir les photographies",
+    "contactTitle": "Un projet en tête ?",
+    "contactTitle2": "Parlons-en."
+  },
+  "work": {
+    "title": "Projets",
+    "intro": "Études de cas des projets que j’ai conçus et développés, en distinguant clairement mon travail de celui de l’équipe.",
+    "caseStudy": "Lire l’étude de cas",
+    "role": "Rôle",
+    "stack": "Technologies",
+    "year": "Année",
+    "category": "Catégorie",
+    "kinds": {
+      "professional": "Professionnel",
+      "design": "Graphisme",
+      "personal": "Personnel"
+    }
+  },
+  "project": {
+    "back": "Tous les projets",
+    "contents": "Sommaire",
+    "repository": "Dépôt",
+    "linksLabel": "Liens",
+    "live": "Site en ligne",
+    "next": "Projet suivant",
+    "projectScope": "Le projet",
+    "teamScope": "L’équipe",
+    "myScope": "Mes contributions",
+    "decision": {
+      "context": "Contexte",
+      "choice": "Choix",
+      "tradeoff": "Compromis"
+    },
+    "before": "Avant",
+    "after": "Après",
+    "desktop": "Ordinateur",
+    "mobile": "Mobile",
+    "illustration": "Illustration",
+    "mine": "Créé par moi",
+    "noScreenshots": "UniServices traite des données personnelles et reste un outil interne : cette page montre donc l’architecture plutôt que des captures d’écran."
+  },
+  "about": {
+    "title": "À propos",
+    "lede": "Développeuse de métier, créatrice d’images de formation. Je construis des logiciels utilisés au quotidien, et je tiens à ce qu’ils se lisent bien.",
+    "portraitCaption": "teamLab Borderless, Tokyo, 2025.",
+    "storyTitle": "Le chemin le plus long",
+    "skillsTitle": "Compétences",
+    "skillsCore": "Au quotidien, en contexte professionnel",
+    "skillsFamiliar": "Utilisées en projets et en formation",
+    "educationTitle": "Formation",
+    "certificationsTitle": "Certification",
+    "languagesTitle": "Langues",
+    "builtWith": "Ce site est construit avec Nuxt 4, TypeScript et Nuxt i18n. Ces outils figurent ici, et non dans mes compétences, tant que je ne les utilise pas au travail."
+  },
+  "photography": {
+    "title": "Photographie",
+    "lede": "Je photographie la structure et la lumière : treillis, câbles, os, pierre, scènes, traînées de lumière. Huit séries, prises au fil des années avec l’appareil que j’avais à ce moment-là.",
+    "series": "Séries",
+    "count": "{count} photographie | {count} photographies",
+    "open": "Ouvrir la photographie : {alt}",
+    "instagram": "Plus sur Instagram"
+  },
+  "lightbox": {
+    "label": "Visionneuse de photographies",
+    "close": "Fermer",
+    "previous": "Photographie précédente",
+    "next": "Photographie suivante",
+    "position": "{current} sur {total}",
+    "hint": "Flèches pour naviguer, Échap pour fermer."
+  },
+  "contact": {
+    "title": "Contact",
+    "lede": "Le plus simple pour me joindre reste l’e-mail. Je lis tout et je réponds sous quelques jours.",
+    "email": "E-mail",
+    "copy": "Copier l’adresse",
+    "copied": "Adresse copiée dans le presse-papiers",
+    "copyFailed": "La copie a échoué ; l’adresse est {email}",
+    "elsewhere": "Ailleurs",
+    "resume": "CV (PDF)",
+    "availability": "Basée en France, ouverte aux opportunités internationales et à la mobilité."
+  },
+  "resume": {
+    "title": "CV",
+    "lede": "L’essentiel, dans un format qui s’imprime bien et se lit bien par les logiciels de recrutement. Également disponible en PDF, en français et en anglais.",
+    "downloadEn": "Télécharger le PDF (anglais)",
+    "downloadFr": "Télécharger le PDF (français)",
+    "print": "Imprimer",
+    "summaryTitle": "Profil",
+    "summary": "Développeuse web full-stack avec quatre ans d’expérience sur des applications en production dans un institut universitaire. J’ai lancé et je pilote UniServices, une suite modulaire en Symfony, API Platform et Vue.js, de l’architecture à la revue de code. Formée au graphisme et à la photographie, ce qui se voit dans ma façon de concevoir des interfaces.",
+    "experienceTitle": "Expérience",
+    "projectsTitle": "Projets choisis",
+    "skillsTitle": "Compétences",
+    "educationTitle": "Formation",
+    "languagesTitle": "Langues",
+    "present": "aujourd’hui"
+  },
+  "legal": {
+    "title": "Mentions légales"
+  },
+  "footer": {
+    "colophon": "Composé en Instrument Sans, Instrument Serif et IBM Plex Mono. Construit avec Nuxt. Sans cookies, sans suivi.",
+    "legal": "Mentions légales",
+    "rights": "Toutes les photographies © Cyndel Herolt.",
+    "top": "Haut de page"
+  },
+  "error": {
+    "code": "Erreur {code}",
+    "notFoundTitle": "Cette page est hors cadre.",
+    "notFoundBody": "L’adresse a peut-être changé, ou la page n’a jamais existé. Tout le reste est toujours là.",
+    "genericTitle": "Une erreur est survenue.",
+    "home": "Retour à l’accueil"
+  },
+  "seo": {
+    "ogAlt": "Cyndel Herolt, développeuse web full-stack : Symfony, API Platform, Vue.js, Nuxt.",
+    "ogProjectAlt": "Étude de cas : {title}, par Cyndel Herolt.",
+    "homeTitle": "Cyndel Herolt — Développeuse web full-stack (Symfony, Vue.js, Nuxt)",
+    "homeDescription": "Cyndel Herolt est développeuse web full-stack basée en France. Elle développe des applications en PHP, Symfony, API Platform, Vue.js et Nuxt, avec une formation en graphisme et en photographie.",
+    "workTitle": "Projets",
+    "workDescription": "Études de cas de Cyndel Herolt : UniServices, suite universitaire modulaire en Symfony et Vue.js, UniFolio, et travaux graphiques.",
+    "aboutTitle": "À propos",
+    "aboutDescription": "Du graphisme et de la photographie au développement full-stack : le parcours, les compétences et la formation de Cyndel Herolt.",
+    "photographyTitle": "Photographie",
+    "photographyDescription": "Photographies de Cyndel Herolt : Japon, galerie de paléontologie, Malte, concerts, feu d’artifice, Alpes, aquarium et skatepark.",
+    "contactTitle": "Contact",
+    "contactDescription": "Contacter Cyndel Herolt, développeuse web full-stack basée en France, ouverte aux opportunités internationales.",
+    "resumeTitle": "CV",
+    "resumeDescription": "CV de Cyndel Herolt, développeuse web full-stack : expérience, projets, compétences et formation. PDF en français et en anglais.",
+    "legalTitle": "Mentions légales",
+    "legalDescription": "Mentions légales et informations de confidentialité de cyndelherolt.fr."
+  }
+}

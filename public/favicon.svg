@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    rect.bg { fill: #f7f6f2; }
+    path { stroke: #151515; }
+    @media (prefers-color-scheme: dark) {
+      rect.bg { fill: #121211; }
+      path { stroke: #ecebe6; }
+    }
+  </style>
+  <rect class="bg" width="64" height="64"/>
+  <g fill="none" stroke-width="4" stroke-linecap="square" transform="translate(8 12)">
+    <path d="M17 3.5H3.5V36.5H17"/>
+    <path d="M25 3.5V36.5"/>
+    <path d="M41 3.5V36.5"/>
+    <path d="M25 25H41"/>
+  </g>
+  <rect x="51.5" y="44.5" width="5" height="5" fill="#304ffe"/>
+</svg>
