@@ -27,7 +27,6 @@ test('the main pages are reachable from the header', async ({ page, isMobile }) 
   for (const [name, path] of [
     [/^work$/i, '/work'],
     [/^about$/i, '/about'],
-    [/^photography$/i, '/photography'],
     [/^contact$/i, '/contact'],
   ] as const) {
     if (isMobile) await header.getByRole('button', { name: /menu/i }).click()

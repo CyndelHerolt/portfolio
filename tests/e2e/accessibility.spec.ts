@@ -1,6 +1,5 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
-import { openInteractive } from './helpers'
 import { allPages } from './routes'
 
 /*
@@ -22,11 +21,3 @@ for (const colorScheme of ['light', 'dark'] as const) {
     }
   })
 }
-
-test('the photo viewer has no detectable accessibility violations when open', async ({ page }) => {
-  await openInteractive(page, '/photography')
-  await page.locator('button[data-photo]').first().click()
-  await expect(page.locator('dialog[open]')).toBeVisible()
-  const results = await new AxeBuilder({ page }).include('dialog').withTags(['wcag2a', 'wcag2aa', 'wcag22aa']).analyze()
-  expect(results.violations.map((v) => v.id)).toEqual([])
-})

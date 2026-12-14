@@ -6,8 +6,8 @@ export interface LegalSection {
 }
 
 /**
- * Legal notice (mentions légales, LCEN art. 6). The hosting provider must be
- * filled in before going live: see CONTENT_TODO.md.
+ * Legal notice (mentions légales, LCEN art. 6). Hosting provider details are
+ * taken from PulseHeberg's own legal notice (pulseheberg.com, December 2026).
  */
 export const legal: LegalSection[] = [
   {
@@ -20,8 +20,14 @@ export const legal: LegalSection[] = [
   {
     title: { en: 'Hosting', fr: 'Hébergement' },
     body: {
-      en: ['Hosting provider: to be confirmed before publication.'],
-      fr: ['Hébergeur : à préciser avant la mise en ligne.'],
+      en: [
+        'Hosting provider: PulseHeberg SAS, 9 boulevard de Strasbourg, 83000 Toulon, France. Phone: +33 4 22 14 13 60.',
+        'The site runs on a virtual private server administered by the publisher.',
+      ],
+      fr: [
+        'Hébergeur : PulseHeberg SAS, 9 boulevard de Strasbourg, 83000 Toulon, France. Téléphone : 04 22 14 13 60.',
+        'Le site est servi par un serveur privé virtuel administré par l’éditrice.',
+      ],
     },
   },
   {
@@ -45,12 +51,12 @@ export const legal: LegalSection[] = [
       en: [
         'Photographs, texts and graphic work on this site are by Cyndel Herolt unless stated otherwise, and may not be reused without permission.',
         'Graphic design work made for the IUT de Troyes is shown as part of a professional portfolio. UniServices is a project of the IUT de Troyes; its code is not reproduced here.',
-        'Fonts: Instrument Sans, Instrument Serif and IBM Plex Mono, under the SIL Open Font License 1.1.',
+        'Fonts: Archivo, Instrument Serif and IBM Plex Mono, under the SIL Open Font License 1.1.',
       ],
       fr: [
         'Les photographies, textes et créations graphiques de ce site sont de Cyndel Herolt, sauf mention contraire, et ne peuvent être réutilisés sans autorisation.',
         'Les créations graphiques réalisées pour l’IUT de Troyes sont présentées dans le cadre d’un portfolio professionnel. UniServices est un projet de l’IUT de Troyes ; son code n’est pas reproduit ici.',
-        'Polices : Instrument Sans, Instrument Serif et IBM Plex Mono, sous licence SIL Open Font License 1.1.',
+        'Polices : Archivo, Instrument Serif et IBM Plex Mono, sous licence SIL Open Font License 1.1.',
       ],
     },
   },

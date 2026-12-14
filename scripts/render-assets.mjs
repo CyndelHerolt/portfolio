@@ -31,7 +31,7 @@ mkdirSync(join(publicDir, 'og'), { recursive: true })
 
 /* ------------------------------------------------------------------ icons */
 
-const PAPER = '#f7f6f2'
+const PAPER = '#ebe5da'
 const svg = readFileSync(join(publicDir, 'favicon.svg'))
 const icons = [
   { file: 'favicon-32.png', size: 32, padding: 0 },
@@ -82,61 +82,81 @@ const copy = {
   },
 }
 
+/*
+ * The cards follow the site's printed-matter look, in its dark theme: bone
+ * type on black, the title in the display face, a red halftone screen cut
+ * from one of Cyndel's photographs, crop marks in the corners.
+ */
 const CARD_CSS = `
-  html, body { margin: 0; background: #f7f6f2; }
-  .og { position: relative; width: 1200px; height: 630px; box-sizing: border-box; color: #151515; overflow: hidden;
-    background-image: repeating-linear-gradient(90deg, rgb(21 21 21 / 7%) 0 1px, transparent 1px 100px); }
-  .mark { position: absolute; top: 60px; left: 72px; width: 58px; height: 48px; }
-  .kicker, .line, .place { position: absolute; margin: 0; font-family: var(--font-mono); font-size: 20px;
-    letter-spacing: 0.06em; text-transform: uppercase; color: #696965; }
-  .kicker { top: 72px; right: 72px; }
+  html, body { margin: 0; background: var(--paper); }
+  .og { position: relative; width: 1200px; height: 630px; box-sizing: border-box; color: var(--ink); overflow: hidden;
+    background: var(--paper); }
+  .screen { position: absolute; top: 0; right: 0; width: 520px; height: 630px; background: var(--screen); opacity: 0.85;
+    -webkit-mask: var(--mask) center / cover no-repeat; mask: var(--mask) center / cover no-repeat; }
+  .crop { position: absolute; width: 22px; height: 22px; border-color: var(--accent); border-style: solid; border-width: 0; }
+  .crop.tl { top: 32px; left: 32px; border-top-width: 2px; border-left-width: 2px; }
+  .crop.br { bottom: 32px; right: 32px; border-bottom-width: 2px; border-right-width: 2px; }
+  .mark { position: absolute; top: 64px; left: 72px; width: 58px; height: 48px; }
+  .kicker, .line, .place { position: absolute; margin: 0; font-family: var(--font-mono); font-size: 19px;
+    letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  .kicker { top: 78px; left: 160px; }
   .stack { position: absolute; left: 72px; right: 72px; bottom: 132px; }
-  .name { margin: 0 0 12px; font-family: var(--font-serif); font-style: italic; font-size: 52px; line-height: 1; }
-  .title { margin: 0 0 0 -4px; font-family: var(--font-sans); font-weight: 500;
-    font-size: 104px; line-height: 0.95; letter-spacing: -0.035em; max-width: 1000px; }
-  .title.long { font-size: 80px; }
-  .line { left: 72px; bottom: 64px; color: #151515; }
-  .place { right: 108px; bottom: 64px; }
-  .dot { position: absolute; right: 72px; bottom: 66px; width: 18px; height: 18px; background: #304ffe; }
+  .name { margin: 0 0 14px; font-family: var(--font-serif); font-style: italic; font-size: 50px; line-height: 1; color: var(--accent); }
+  .title { margin: 0 0 0 -4px; font-size: 112px; line-height: 0.88; max-width: 1000px; }
+  .title.long { font-size: 88px; }
+  .line { left: 72px; bottom: 64px; color: var(--ink); }
+  .place { right: 72px; bottom: 64px; }
 `
+/** One halftone screen per card, so that each share image is different. */
+const SCREENS = ['paleo-canine-skull', 'malta-balconies', 'paleo-teeth', 'japan-torii', 'kyoto-pagoda-wires']
+let screenIndex = 0
 
 /**
  * Renders one 1200×630 card. Text is set with textContent, never innerHTML,
  * because project titles are read from the pages.
  */
 async function renderCard(page, card, file) {
+  const screen = `/textures/${SCREENS[screenIndex++ % SCREENS.length]}.webp`
   await page.evaluate(
-    ({ card, css }) => {
-      document.documentElement.dataset.theme = 'light'
+    ({ card, css, screen }) => {
+      document.documentElement.dataset.theme = 'dark'
       document.body.innerHTML = `
         <div class="og">
+          <div class="screen"></div>
+          <span class="crop tl"></span><span class="crop br"></span>
           <svg class="mark" viewBox="0 0 48 40" aria-hidden="true">
-            <g fill="none" stroke="#151515" stroke-width="3" stroke-linecap="square">
+            <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square">
               <path d="M17 3.5H3.5V36.5H17"/><path d="M25 3.5V36.5"/><path d="M41 3.5V36.5"/><path d="M25 25H41"/>
             </g>
           </svg>
           <p class="kicker"></p>
-          <div class="stack"><p class="name"></p><p class="title"></p></div>
-          <p class="line"></p><p class="place"></p><span class="dot"></span>
+          <div class="stack"><p class="name"></p><p class="title display"></p></div>
+          <p class="line"></p><p class="place"></p>
         </div>`
       for (const key of ['kicker', 'name', 'title', 'line', 'place']) {
         document.querySelector(`.og .${key}`).textContent = card[key]
       }
-      if (card.title.length > 26) document.querySelector('.og .title').classList.add('long')
+      if (card.title.length > 16) document.querySelector('.og .title').classList.add('long')
+      document.querySelector('.og .screen').style.setProperty('--mask', `url("${screen}")`)
       const style = document.createElement('style')
       style.textContent = css
       document.head.appendChild(style)
     },
-    { card, css: CARD_CSS },
+    { card, css: CARD_CSS, screen },
   )
-  await page.evaluate(async () => {
+  await page.evaluate(async (screen) => {
     await Promise.all([
       document.fonts.load('italic 56px "Instrument Serif"'),
-      document.fonts.load('500 104px "Instrument Sans Variable"'),
+      document.fonts.load('800 104px "Archivo Variable"'),
       document.fonts.load('20px "IBM Plex Mono"'),
+      new Promise((done) => {
+        const image = new Image()
+        image.onload = image.onerror = done
+        image.src = screen
+      }),
     ])
     await document.fonts.ready
-  })
+  }, screen)
   await page.screenshot({ path: join(publicDir, 'og', file), clip: { x: 0, y: 0, width: 1200, height: 630 } })
   console.log(`✓ og/${file}`)
 }

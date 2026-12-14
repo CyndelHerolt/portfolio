@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { caseScreens } from '~~/content/visuals'
 import { findProject, projects } from '~~/content/projects'
 import { projectSchema } from '~/utils/structured-data'
 
@@ -13,6 +14,7 @@ if (!project) {
   throw createError({ statusCode: 404, statusMessage: 'Project not found', fatal: true })
 }
 
+const screen = caseScreens[project.slug]!
 const copy = computed(() => l(project.copy))
 const index = projects.indexOf(project)
 const next = projects[(index + 1) % projects.length]!
@@ -38,10 +40,11 @@ useHead(() => ({
 
 <template>
   <article class="case">
+    <UiHalftone v-if="screen.layout === 'corner'" :id="screen.id" class="page-screen" eager />
     <header class="container intro grid">
       <NuxtLink :to="localePath('/work')" class="back label">← {{ t('project.back') }}</NuxtLink>
       <p class="kind label">{{ String(index + 1).padStart(2, '0') }} — {{ copy.category }}</p>
-      <h1 class="title">{{ copy.title }}</h1>
+      <h1 class="title display">{{ copy.title }}</h1>
       <p class="summary">{{ copy.summary }}</p>
       <dl class="meta">
         <div>
@@ -67,11 +70,16 @@ useHead(() => ({
     </header>
 
     <div class="container">
-      <UiFrame class="hero-visual" :caption="project.plate ? l(project.plate.caption) : undefined">
-        <WorkVisual :project="project" sizes="100vw" priority />
-      </UiFrame>
+      <div class="hero-wrap" :class="`is-${screen.layout}`">
+        <UiHalftone v-if="screen.layout === 'offset'" :id="screen.id" class="case-screen" :position="screen.position" eager />
+        <UiFrame class="hero-visual" :caption="project.plate ? l(project.plate.caption) : undefined">
+          <WorkVisual :project="project" sizes="100vw" priority />
+        </UiFrame>
+      </div>
       <p v-if="project.slug === 'uniservices'" class="notice">{{ t('project.noScreenshots') }}</p>
     </div>
+
+    <UiHalftone v-if="screen.layout === 'band'" :id="screen.id" class="case-band" :position="screen.position" />
 
     <div class="container body grid">
       <nav class="toc" :aria-label="t('project.contents')">
@@ -84,6 +92,7 @@ useHead(() => ({
             </a>
           </li>
         </ol>
+        <UiHalftone v-if="screen.layout === 'margin'" :id="screen.id" class="margin-screen" :position="screen.position" />
       </nav>
 
       <div class="sections">
@@ -141,11 +150,9 @@ useHead(() => ({
   color: var(--ink);
 }
 
+/* Sized so that the longest word of a project name ("Communication") holds on one line. */
 .title {
-  font-size: var(--step-display);
-  line-height: var(--leading-tight);
-  letter-spacing: var(--tracking-display);
-  font-stretch: 92%;
+  font-size: clamp(2.1rem, 0.25rem + 9.4vw, 14rem);
   overflow-wrap: anywhere;
 }
 
@@ -181,6 +188,49 @@ useHead(() => ({
 
 .hero-visual :deep(.visual) {
   max-height: 80vh;
+}
+
+/* Halftone placements, one per project (content/visuals.ts, caseScreens). */
+.hero-wrap {
+  position: relative;
+  isolation: isolate;
+}
+
+/* offset: behind the visual, shifted up and right like a misregistered plate. */
+.is-offset .case-screen {
+  position: absolute;
+  z-index: -1;
+  top: calc(var(--space-7) * -1);
+  right: calc(var(--gutter) * -1);
+  width: 60%;
+  height: 100%;
+  aspect-ratio: auto !important;
+}
+
+/*
+ * margin: an ornament of the page, not of the project. A narrow column of
+ * screen under the table of contents, bleeding off the left edge of the page
+ * and following the reading on large screens; a short strip on small ones.
+ */
+.margin-screen {
+  height: clamp(5rem, 3rem + 6vw, 8rem);
+  margin-top: var(--space-6);
+  margin-inline-start: calc(var(--gutter) * -1);
+  aspect-ratio: auto !important;
+}
+
+@media (min-width: 64rem) {
+  .margin-screen {
+    width: 70%;
+    height: min(62vh, 36rem);
+  }
+}
+
+/* band: a full-width strip between the visual and the text. */
+.case-band {
+  height: clamp(7rem, 4rem + 10vw, 14rem);
+  margin-top: var(--space-8);
+  aspect-ratio: auto !important;
 }
 
 .notice {
@@ -284,8 +334,10 @@ useHead(() => ({
 }
 
 @media (min-width: 64rem) {
+  /* Nine columns: the longest word still holds on one line. */
   .title {
     grid-column: 1 / 10;
+    font-size: min(7.4vw, 12rem);
   }
 
   .summary {

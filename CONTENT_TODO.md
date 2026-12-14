@@ -4,9 +4,9 @@ Tout ce que je n’ai pas pu vérifier moi-même est listé ici. Rien n’a ét�
 
 ## Bloquant avant la mise en ligne
 
-- [ ] **Hébergeur** (obligation légale, mentions légales) : nom, adresse et téléphone de l’hébergeur choisi. → `content/legal.ts`, section « Hébergement ».
+- [x] **Hébergeur** (obligation légale, mentions légales) : nom, adresse et téléphone de l’hébergeur choisi. → `content/legal.ts`, section « Hébergement ».
 - [ ] **Droit de montrer les créations graphiques de l’IUT** (affiches JPO, graduation, signalétique, vœux) : confirmer que tu peux les présenter dans un portfolio public, et si les illustrations sont de toi ou d’une banque d’images (certaines affiches contiennent des photos de modèles qui semblent issues de banques d’images). → `content/projects/iut-communication.ts`.
-- [ ] **Photo de silhouette (page À propos)** : confirmer que c’est bien toi, qui l’a prise, et que le lieu est teamLab Borderless, Tokyo, 2025. → `content/photography.ts` (`portrait`), `i18n/locales/*.json` (`portraitCaption`).
+- [ ] **Photo de silhouette (page À propos)** : confirmer que c’est bien toi, qui l’a prise, et que le lieu est teamLab Borderless, Tokyo, 2025. → `content/visuals.ts` (`portrait`), `i18n/locales/*.json` (`portraitCaption`).
 
 ## UniServices
 
@@ -30,20 +30,12 @@ Tout ce que je n’ai pas pu vérifier moi-même est listé ici. Rien n’a ét�
 - [ ] **LinkedIn** (`linkedin.com/in/cyndel-herolt`) et **Instagram** (`@cyndel_hlt`) : vérifier que ce sont bien les profils à afficher.
 - [ ] **Récit « À propos »** : relire les cinq chapitres ; ils reprennent ton parcours sans rien de privé. Une citation sur l’aphantasie figurait sur ton ancien site ; je ne l’ai pas reprise (information de santé). À ajouter seulement si tu le souhaites. → `content/about.ts`.
 
-## Photographie
+## Photographies (univers graphique)
 
-La galerie est désormais alimentée par ton dossier PHOTO (203 photos, 8 séries ; le feu d’artifice a sa propre série depuis ton dossier `FeuArtifice`). L’ancienne série « Fragments » (métro, mouette, Biarritz, passerelle, silhouette) a été retirée car ces photos ne sont pas dans PHOTO : ajoute-les à PHOTO si tu veux les garder.
+La page Photographie a été retirée à ta demande : tes photos servent maintenant de matière graphique (trames de demi-teinte, bandeaux duotone). Le pied de page indique « Toutes les photographies de ce site sont les miennes ». Le site n’utilise plus que 13 photos, choisies sans personne reconnaissable : crânes, cornes et squelettes de la Galerie de paléontologie (Paris), feux d’artifice, câbles de Kyoto, façades de Malte. La liste est dans `content/visuals.ts`.
 
-- [ ] **Droit à l’image, à vérifier en priorité** : des personnes sont reconnaissables. Il faut leur accord, ou au minimum être sûre que la diffusion est acceptable :
-  - **Musique** (67 photos de concert) : gros plans d’artistes sur scène, un slammeur et le public (`stage-crowd-surf`), un chanteur au milieu du public (`stage-in-the-crowd`). Les noms de groupes visibles sur les fonds de scène ne sont pas cités dans les textes.
-  - **Skate** (5 photos) : les skateurs sont reconnaissables.
-  - **Japon** : une femme dans la foule à Osaka (`osaka-crowd`).
-    → Pour retirer une photo, supprime sa ligne dans `content/photography.ts` et dans `assets-src/images.json`, puis relance `npm run images`.
-- [ ] **Lieux à préciser** : l’aquarium, le skatepark et les salles de concert sont affichés de façon générique (« Aquarium », « Skatepark », « Sur scène »). Le lieu du feu d’artifice n’est pas précisé.
-- [ ] **Lieux déduits, à vérifier** : Gozo pour les photos de Malte du 14 juillet 2022 (déduit de tes anciennes légendes pour deux d’entre elles) ; Kyoto pour les photos du Japon des 1er et 2 août 2025 ; sanctuaire Namba Yasaka (Osaka) pour la tête de lion.
-- [ ] **Texte de la page Photographie** : je n’y nomme plus d’appareil. Tes photos viennent de quatre appareils (Canon EOS 1100D, Nikon D5300, Sony α6000 et un téléphone), et non uniquement du Sony α6000 comme l’indiquait ton ancien site.
-
-- [ ] **Photo d’accueil (`me.png`)** : légende provisoire « En concert, en noir et blanc. » Si quelqu’un d’autre a pris la photo ou réalisé le collage, indique-le pour le créditer. → `i18n/locales/*.json` (`hero.photoCaption`, `hero.photoAlt`).
+- [ ] **Photos prises au Muséum** (Galerie de paléontologie) : les spécimens ne posent pas de question de droit d’auteur, mais vérifie que le règlement de visite du Muséum ne restreint pas la diffusion des photos prises sur place sur un site personnel.
+- [ ] **Photo d’accueil (`me.png`)** : si quelqu’un d’autre a pris la photo ou réalisé le collage, il faut le créditer (la mention « toutes les photographies sont les miennes » ne serait alors plus exacte). → `i18n/locales/*.json` (`hero.photoCaption`, `footer.rights`).
 
 ## Ce portfolio
 
@@ -57,3 +49,5 @@ npm test                 # vérifie traductions, images, structure
 npm run dev              # puis, dans un second terminal :
 npm run assets:render    # régénère les PDF du CV et les images de partage
 ```
+
+- [ ] Photo de concert (accueil, « Fig. 02 », `Musique/DSC00416.jpg`) : le bassiste est reconnaissable, même en trame. Vérifier que la diffusion sur le site te convient au regard de son droit à l'image (accord du musicien ou du groupe si possible).

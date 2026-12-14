@@ -1,49 +1,52 @@
 # Design system
 
-**Concept: engineering with a creative perspective.** The site is set like a printed technical publication: a strict grid, numbered sections, figure captions, crop marks around images. Structure carries the identity; decoration is kept to a single accent colour.
+**Concept: printed matter.** The site is set like a run of posters and spec sheets: heavy condensed capitals, a strict grid, numbered sections, registration and crop marks, film grain, and Cyndel's own photographs printed as red halftone screens. Black stock and signal red in the dark theme; bone paper with black and red ink in the light theme.
 
 All tokens are CSS custom properties in `app/assets/css/tokens.css`.
 
 ## Typography
 
-| Role                   | Typeface                               | Use                                           |
-| ---------------------- | -------------------------------------- | --------------------------------------------- |
-| Sans (`--font-sans`)   | Instrument Sans (variable, width axis) | Headings, interface, body text                |
-| Serif (`--font-serif`) | Instrument Serif, regular and italic   | Name, statements, captions with a human voice |
-| Mono (`--font-mono`)   | IBM Plex Mono 400/500                  | Labels, indexes, dates, code                  |
+| Role                   | Typeface                                           | Use                                                     |
+| ---------------------- | -------------------------------------------------- | ------------------------------------------------------- |
+| Sans (`--font-sans`)   | Archivo (variable: weight 100–900, width 62–125 %) | Poster titles (`.display`), interface, body text        |
+| Serif (`--font-serif`) | Instrument Serif, regular and italic               | The name, statements: a hand-set voice over the posters |
+| Mono (`--font-mono`)   | IBM Plex Mono 400/500                              | Labels, indexes, technical marks (`.hud`), buttons      |
 
 All three are under the SIL Open Font License 1.1, self-hosted through Fontsource; no request leaves the domain.
 
-The scale is fluid (`clamp()`), from `--step--2` (11–12 px, labels) to `--step-display` (52–184 px, the hero). Display sizes use tight tracking (around −0.035em); mono labels are uppercase with open tracking.
+`.display` sets poster type: Archivo at weight 820 and width 72 % (`--display-weight`, `--display-stretch`), uppercase, leading 0.86. The scale is fluid (`clamp()`), from `--step--2` (11–12 px, labels) to `--step-display` (56–240 px).
 
 ## Colour
 
 | Token            | Light     | Dark      |
 | ---------------- | --------- | --------- |
-| `--paper`        | `#f7f6f2` | `#121211` |
-| `--paper-raised` | `#efede7` | `#1b1b19` |
-| `--ink`          | `#151515` | `#ecebe6` |
-| `--ink-soft`     | `#3a3a38` | `#c9c7c0` |
-| `--muted`        | `#696965` | `#9c9a93` |
-| `--accent`       | `#304ffe` | `#8295ff` |
-| `--accent-ink`   | `#ffffff` | `#0b0b0b` |
-
-The muted grey of the brief (`#737373`) was darkened to `#696965` so that small text reaches AA contrast on the warm paper. The accent is lightened in dark mode for the same reason.
+| `--paper`        | `#ebe5da` | `#0e0d0c` |
+| `--paper-raised` | `#e0d9cc` | `#191715` |
+| `--ink`          | `#111010` | `#efe9df` |
+| `--ink-soft`     | `#34302b` | `#cfc8bc` |
+| `--muted`        | `#625b52` | `#9a9389` |
+| `--accent`       | `#b8260f` | `#ff4b2b` |
+| `--accent-ink`   | `#ffffff` | `#0e0d0c` |
+| `--screen`       | `#b8260f` | `#ff4b2b` |
 
 Contrast ratios, computed with the WCAG 2.x relative-luminance formula:
 
 | Pair                          | Ratio   | AA (4.5:1) |
 | ----------------------------- | ------- | ---------- |
-| ink on paper (light)          | 16.89:1 | pass       |
-| ink-soft on paper (light)     | 10.54:1 | pass       |
-| muted on paper (light)        | 5.10:1  | pass       |
-| muted on paper-raised (light) | 4.71:1  | pass       |
-| accent on paper (light)       | 5.28:1  | pass       |
-| white on accent (light)       | 5.71:1  | pass       |
-| ink on paper (dark)           | 15.70:1 | pass       |
-| muted on paper (dark)         | 6.66:1  | pass       |
-| accent on paper (dark)        | 6.87:1  | pass       |
-| accent-ink on accent (dark)   | 7.21:1  | pass       |
+| ink on paper (light)          | 15.15:1 | pass       |
+| ink-soft on paper (light)     | 10.45:1 | pass       |
+| muted on paper (light)        | 5.34:1  | pass       |
+| muted on paper-raised (light) | 4.77:1  | pass       |
+| accent on paper (light)       | 5.04:1  | pass       |
+| white on accent (light)       | 6.32:1  | pass       |
+| ink on paper (dark)           | 16.08:1 | pass       |
+| ink-soft on paper (dark)      | 11.69:1 | pass       |
+| muted on paper (dark)         | 6.39:1  | pass       |
+| muted on paper-raised (dark)  | 5.88:1  | pass       |
+| accent on paper (dark)        | 5.82:1  | pass       |
+| accent-ink on accent (dark)   | 5.82:1  | pass       |
+
+Text never sits on a halftone screen.
 
 The theme follows the system setting until the visitor picks one; the choice is stored in `localStorage` and applied before first paint by an inline script, so there is no flash.
 
@@ -52,14 +55,18 @@ The theme follows the system setting until the visitor picks one; the choice is 
 - 4 columns on mobile, 8 from 48 rem, 12 from 64 rem (`.grid` in `layout.css`).
 - Fluid page margin (`--page-margin`, 20–88 px) and gutter (`--gutter`, 16–32 px); content width capped at `--max-width` (110 rem).
 - Spacing scale `--space-1` (4 px) to `--space-9` (80–160 px). The three largest steps are fluid.
+- Halftone screens may bleed past the page edge; `main` clips horizontally, so the page never scrolls sideways.
 
 ## Motifs
 
-- **Monogram** (`Monogram.vue`, `public/favicon.svg`): C drawn as a bracket, H with its crossbar on the lower third, and a square accent "focus point".
-- **Numbering**: sections, expertise areas and case-study chapters are indexed `01`, `02`… in mono.
-- **Figures**: images sit in `UiFrame` with optional crop marks and a mono caption (`Fig. 01 — …`).
+- **Halftone screens** (`UiHalftone`): photographs from the Paris palaeontology gallery (skulls, horns, ribcage) and from Kyoto and Malta, turned into dot screens by `scripts/halftones.mjs` and used as CSS masks over `--screen`. One file per photograph prints in the right colour in both themes.
+- **Interludes** (home page): three printed devices between sections, each used once, all decorative and hidden from assistive technology: a contact sheet of halftone frames (`HomeInterludeSheet`), a wide letterboxed photograph printed in two colours (`HomeInterludeFigure`), and a printer's colour control bar with computed dot screens (`HomeInterludeBar`).
+- **Grain**: generated SVG noise over the whole page (`body::after`), switched off with `prefers-contrast: more`.
+- **Technical marks** (`.hud`): mono index, red dot and hairline (`01 ● ———`); registration mark beside framed figures.
+- **Monogram** (`Monogram.vue`, `public/favicon.svg`): C drawn as a bracket, H with its crossbar on the lower third.
+- **Figures**: images sit in `UiFrame` with red crop marks and a mono caption (`Fig. 01 — …`).
 - **Plates**: internal tools are shown as drawn diagrams (`work/Plate.vue`) rather than screenshots.
-- **Hairlines**: rules and borders are 1 px, using `--line` / `--line-strong`. No rounded corners, shadows or gradients.
+- **Rules**: 2 px ink rules open sections and project entries; 1 px hairlines (`--line`) inside. No rounded corners or shadows.
 
 ## Motion
 
@@ -86,7 +93,7 @@ The theme follows the system setting until the visitor picks one; the choice is 
 | `UiCopyEmail`                          | Copies the address, announces the result to screen readers          |
 | `WorkEntry`, `WorkVisual`, `WorkPlate` | Project list                                                        |
 | `Case*`                                | Case-study blocks (see ADDING_A_PROJECT.md)                         |
-| `PhotoGrid`, `PhotoLightbox`           | Justified grid and native `<dialog>` viewer                         |
+| `UiHalftone`                           | Halftone screen (decorative)                                        |
 
 ## Accessibility conventions
 

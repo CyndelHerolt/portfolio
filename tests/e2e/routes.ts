@@ -7,7 +7,6 @@ export const pages = [
   '/work/iut-visual-communication',
   '/work/this-portfolio',
   '/about',
-  '/photography',
   '/contact',
   '/resume',
   '/legal',

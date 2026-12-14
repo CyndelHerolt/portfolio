@@ -1,71 +1,44 @@
 # Adding photographs
 
-Photographs go through a build-time pipeline: originals stay on your machine, and only light WebP derivatives are committed.
+The site has no photo gallery: Cyndel's photographs are its graphic material (halftone screens, two-colour prints, portraits). Every photograph on the site is her own; the footer and the legal notice say so.
 
-## 1. Put the original in your photo library
+Originals stay on your machine. Only light WebP derivatives are committed, so the site builds without them.
 
-The photographs come from a photo library folder outside the repository, one subfolder per series (for example `Japon/`, `Malte/`, `Musique/`). Its location is given to the pipeline by the `PHOTO_SOURCE` environment variable; without it, the pipeline looks in `assets-src/photos/` (ignored by Git).
+## 1. The photo library
 
-JPEG, PNG, WebP or TIFF; full resolution is fine. The pipeline only reads this folder, it never writes to it.
+The photographs come from a folder outside the repository, one subfolder per series (for example `Paleo/`, `FeuArtifice/`). Its location is given by the `PHOTO_SOURCE` environment variable (default: `assets-src/photos`, ignored by Git).
 
-Only add photographs you took yourself. Avoid recognisable people unless they agreed, and third-party artwork or brands that are the main subject.
+Only add photographs you took yourself. Avoid recognisable people unless they agreed: a halftone screen does not make a face anonymous.
 
-## 2. Give it an id
+## 2. Declare the source
 
-Add a line to `assets-src/images.json`:
+In `assets-src/images.json`, map an image id to its file:
 
 ```json
-"alps-ridge": "photo:Nevache/IMG_1234.jpg"
+"paleo-canine-skull": "photo:Paleo/DSC09123.jpg"
 ```
 
-`photo:` means "relative to the photo library folder". Paths without it are relative to `assets-src/` (used for the design work and the portrait).
-
-The id (`alps-ridge`) is what the content refers to. Use lowercase and hyphens; keep it descriptive.
-
-## 3. Run the pipeline
-
-PowerShell:
-
-```powershell
-$env:PHOTO_SOURCE = "C:\path\to\your\PHOTO"; npm run images
-```
-
-macOS / Linux:
+## 3. Generate the light versions
 
 ```bash
-PHOTO_SOURCE=~/Pictures/PHOTO npm run images
+PHOTO_SOURCE="/mnt/c/Users/User/OneDrive - URCA/Images/PHOTO" npm run images
 ```
 
-For each new or changed image this writes `public/images/<id>-<width>.webp` at 480, 960 and 1600 px wide (never larger than the original), applies the EXIF orientation, writes no camera metadata (no GPS position, no camera serial), and records size and placeholder colour in `content/generated/image-manifest.json`. Unchanged images are skipped; `npm run images -- --force` rebuilds everything. Files that no longer belong to any image are deleted from `public/images/`.
+PowerShell: `$env:PHOTO_SOURCE = "C:\Users\User\OneDrive - URCA\Images\PHOTO"; npm run images`
 
-If an original is missing (for example on another computer or in CI), the image keeps its previous output and the build still works.
+This writes three WebP widths (480, 960, 1600 px) to `public/images/` and updates `content/generated/image-manifest.json`. Camera metadata (including GPS) is never copied. Each file stays under 450 kB; a unit test fails above 500 kB. Images no longer listed are removed. A photograph that is also listed in `assets-src/halftones.json` is only the raw material of a halftone screen: it gets a single 1600 px variant in `assets-src/halftone-sources/`, which is committed but never published.
 
-## 4. Reference it
+## 4. Use it
 
-In `content/photography.ts`, add the photo to a series:
+- **As a halftone screen**: add the id to `assets-src/halftones.json` (dot size, floor, gamma, invert; see the comment in the file), run `npm run halftones`, then reference it in `content/visuals.ts` (`halftones`) and place it with `<UiHalftone :id="halftones.name" />`.
+- **As content** (a portrait, an image that carries meaning): use `<UiResponsiveImage :id="…" :alt="…" />` with alternative text in both languages.
 
-```ts
-p(
-  'alps-ridge',
-  ['Alt text describing the image for someone who cannot see it.', 'Texte alternatif décrivant l’image pour qui ne peut pas la voir.'],
-  nevache, // or ['Place', 'Lieu']
-  '2023-08', // optional, ISO year or year-month
-),
-```
-
-Alt text describes what is in the picture, in a sentence; it does not start with "Photo of".
-
-Dates are optional; add one only if you are sure of it. Dates are not shown on the photography page, but are still used in the home-page selection. The camera metadata is reliable for the Canon EOS 1100D, the Nikon D5300 and the phone; it is not for the Sony α6000, whose clock was not set.
-
-To feature a photograph on the home page, add its id to `featuredPhotoIds`.
-
-A new series is a new entry in `photoSeries` with a title, place and short introduction in both languages. Use a generic description when the exact place is unknown; do not infer one.
+Treated photographs are decorative (`aria-hidden`, empty `alt`): they repeat nothing the text does not say.
 
 ## 5. Check
 
 ```bash
-npm test      # fails if an id is missing from the manifest, alt text is missing, or a file is over 500 kB
-npm run dev
+npm run test:unit
 ```
 
-Commit `assets-src/images.json`, `content/`, `content/generated/image-manifest.json` and the files in `public/images/`.
+The tests check that every referenced image and halftone exists and stays light.

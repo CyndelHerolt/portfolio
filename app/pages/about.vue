@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { story } from '~~/content/about'
-import { portrait } from '~~/content/photography'
+import { halftones, portrait } from '~~/content/visuals'
 import { certifications, education, profile, skills } from '~~/content/profile'
 
 const { t } = useI18n()
@@ -15,12 +15,20 @@ usePageSeo(() => ({
 
 <template>
   <div>
+    <UiHalftone :id="halftones.horns" class="page-screen is-tall" eager />
     <div class="container page">
       <header class="intro grid">
-        <h1 class="title">{{ t('about.title') }}</h1>
+        <h1 class="title display">{{ t('about.title') }}</h1>
         <p class="lede">{{ t('about.lede') }}</p>
-        <UiFrame class="portrait" :caption="t('about.portraitCaption')">
-          <UiResponsiveImage :id="portrait.id" :alt="l(portrait.alt)" sizes="(min-width: 64rem) 58vw, 100vw" ratio="16 / 9" priority />
+        <UiFrame class="portrait" :figure="t('about.portraitFigure')" :caption="t('about.portraitCaption')">
+          <UiResponsiveImage
+            :id="portrait.id"
+            :alt="l(portrait.alt)"
+            sizes="(min-width: 64rem) 58vw, 100vw"
+            ratio="16 / 9"
+            priority
+            class="duotone"
+          />
         </UiFrame>
       </header>
 
@@ -36,6 +44,9 @@ usePageSeo(() => ({
           </li>
         </ol>
       </section>
+
+      <!-- Photography and analogue collage, laid out as a pasted-up poster. -->
+      <AboutOffscreen />
 
       <section class="skills" aria-labelledby="skills-title">
         <h2 id="skills-title" class="block-title">{{ t('about.skillsTitle') }}</h2>
@@ -119,6 +130,36 @@ usePageSeo(() => ({
   margin-top: var(--space-5);
 }
 
+/*
+ * The photograph is printed in two colours: its greys
+ * multiplied over signal red. On hover, the red withdraws and leaves the
+ * photograph in black and white.
+ */
+.duotone {
+  position: relative;
+  background: #000 !important;
+}
+
+.duotone :deep(img) {
+  object-position: 50% 40%;
+  filter: grayscale(1) contrast(1.25) brightness(0.95);
+}
+
+/* The red ink, multiplied over the black-and-white print. */
+.duotone::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--screen);
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  transition: opacity var(--duration-slow) var(--ease-out);
+}
+
+.portrait:hover .duotone::after {
+  opacity: 0;
+}
+
 .block-title {
   margin-bottom: var(--space-6);
   font-size: var(--step-4);
@@ -135,6 +176,7 @@ usePageSeo(() => ({
 }
 
 .story,
+.offscreen,
 .skills,
 .facts {
   margin-top: var(--space-9);
@@ -265,8 +307,9 @@ usePageSeo(() => ({
     align-self: end;
   }
 
+  /* Left-aligned: the halftone screen behind the title stays visible on the right. */
   .portrait {
-    grid-column: 3 / -1;
+    grid-column: 1 / 9;
   }
 
   .marker {

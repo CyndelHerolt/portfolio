@@ -345,7 +345,7 @@ export const uniservices: Project = {
             {
               type: 'text',
               paragraphs: [
-                'Le personnel et les étudiants de l’IUT s’appuyaient sur un intranet important, construit au fil des années. Les besoins s’ajoutaient et chaque ajout devait trouver sa place dans une application fortement couplée. On avait aussi la volonté de réunir plusieurs outils au même endroit pour éviter de multiplier les accès et par conséquent simplifier l\'expérience utilisateur.',
+                "Le personnel et les étudiants de l’IUT s’appuyaient sur un intranet important, construit au fil des années. Les besoins s’ajoutaient et chaque ajout devait trouver sa place dans une application fortement couplée. On avait aussi la volonté de réunir plusieurs outils au même endroit pour éviter de multiplier les accès et par conséquent simplifier l'expérience utilisateur.",
                 'Le dépôt formule l’objectif simplement : refondre l’intranet pour le rendre plus modulaire, plus facile à maintenir et plus agréable à utiliser. Avec une équipe de deux, la maintenabilité n’était pas une préférence mais la condition d’existence du projet.',
               ],
             },

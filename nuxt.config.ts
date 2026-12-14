@@ -2,7 +2,7 @@ import { projects } from './content/projects'
 
 const siteUrl = process.env.NUXT_PUBLIC_SITE_URL ?? 'https://cyndelherolt.fr'
 
-const pages = ['', '/work', '/about', '/photography', '/contact', '/resume', '/legal']
+const pages = ['', '/work', '/about', '/contact', '/resume', '/legal']
 const projectPages = projects.map((project) => `/work/${project.slug}`)
 const prerenderRoutes = [...pages, ...projectPages].flatMap((path) => [path || '/', `/fr${path}`])
 
@@ -13,7 +13,7 @@ export default defineNuxtConfig({
   modules: ['@nuxtjs/i18n', '@nuxt/eslint'],
 
   css: [
-    '@fontsource-variable/instrument-sans/wdth.css',
+    '@fontsource-variable/archivo/wdth.css',
     '@fontsource/instrument-serif/400.css',
     '@fontsource/instrument-serif/400-italic.css',
     '@fontsource/ibm-plex-mono/400.css',
@@ -27,8 +27,8 @@ export default defineNuxtConfig({
       meta: [
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'color-scheme', content: 'light dark' },
-        { name: 'theme-color', content: '#f7f6f2', media: '(prefers-color-scheme: light)' },
-        { name: 'theme-color', content: '#121211', media: '(prefers-color-scheme: dark)' },
+        { name: 'theme-color', content: '#ebe5da', media: '(prefers-color-scheme: light)' },
+        { name: 'theme-color', content: '#0e0d0c', media: '(prefers-color-scheme: dark)' },
         { name: 'author', content: 'Cyndel Herolt' },
       ],
       link: [

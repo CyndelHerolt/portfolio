@@ -20,7 +20,6 @@ Improvements identified while building the site, roughly in order of value.
 - Reach 95 on mobile Lighthouse for every page (today 87–95, see `docs/TEST_REPORT.md`): first measure on the production host (HTTP/2, Brotli, CDN), then reduce what loads before first paint.
 - Subset the fonts to Latin and Latin-1 Supplement only, drop the faces that are rarely used, and preload the two faces used above the fold.
 - A lighter i18n setup: the vue-i18n runtime and message compiler are the largest part of the main JavaScript chunk.
-- Split the photography catalogue (203 photographs with alternative text in two languages) so the home page only loads its six featured photographs.
 - Measure with Lighthouse CI in GitHub Actions on every pull request, with budgets.
 
 ## Engineering

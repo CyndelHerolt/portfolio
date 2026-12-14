@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { halftones } from '~~/content/visuals'
 import { profile } from '~~/content/profile'
 
 const { t, locale } = useI18n()
@@ -9,9 +10,10 @@ usePageSeo(() => ({ title: t('seo.contactTitle'), description: t('seo.contactDes
 
 <template>
   <div class="container page">
+    <UiHalftone :id="halftones.ribcage" class="page-screen" eager />
     <div class="grid">
       <h1 class="title">
-        <span>{{ t('home.contactTitle') }}</span>
+        <span class="display">{{ t('home.contactTitle') }}</span>
         <span class="serif">{{ t('home.contactTitle2') }}</span>
       </h1>
 

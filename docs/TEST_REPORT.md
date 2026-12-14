@@ -1,5 +1,35 @@
 # Test report
 
+> **14 December 2026: the site was redesigned** (printed-matter direction, photography page removed). The checks and Lighthouse figures of the redesign are in the section below. The figures and manual checks further down were measured on the previous design (13 December) and are kept for history only.
+
+## Redesign, 14 December 2026
+
+Run in Ubuntu (WSL), Node 24, Playwright's Chromium headless shell.
+
+| Check                                                       | Result                          |
+| ----------------------------------------------------------- | ------------------------------- |
+| Formatting, lint, types                                     | 0 errors                        |
+| Unit tests (Vitest)                                         | 25 / 25 passed                  |
+| Static generation                                           | 46 routes prerendered, no error |
+| End-to-end (Playwright, incl. axe in light and dark themes) | 90 passed, 1 skipped, 0 failed  |
+
+Lighthouse 13 (Microsoft Edge headless, Windows 11, static build served locally with gzip; not the production host):
+
+| Mode    | Page              | Perf | A11y | Best pr. | SEO | LCP   | CLS   | TBT   |
+| ------- | ----------------- | ---- | ---- | -------- | --- | ----- | ----- | ----- |
+| mobile  | /                 | 83   | 100  | 100      | 100 | 3.9 s | 0.002 | 10 ms |
+| mobile  | /work/uniservices | 82   | 100  | 100      | 100 | 4.1 s | 0.001 | 0 ms  |
+| mobile  | /contact          | 89   | 100  | 100      | 100 | 3.2 s | 0.004 | 0 ms  |
+| mobile  | /fr/about         | 81   | 100  | 100      | 100 | 4.1 s | 0.037 | 0 ms  |
+| mobile  | /resume           | 92   | 100  | 100      | 100 | 2.9 s | 0.002 | 0 ms  |
+| desktop | /                 | 98   | 100  | 100      | 100 | 0.8 s | 0.077 | 0 ms  |
+| desktop | /work/uniservices | 99   | 100  | 100      | 100 | 0.9 s | 0.002 | 0 ms  |
+| desktop | /contact          | 98   | 100  | 100      | 100 | 0.6 s | 0.093 | 0 ms  |
+| desktop | /fr/about         | 99   | 100  | 100      | 100 | 0.8 s | 0.002 | 0 ms  |
+| desktop | /resume           | 100  | 100  | 100      | 100 | 0.6 s | 0.006 | 0 ms  |
+
+Mobile performance is below 90 on four pages: the largest paint is a photograph (simulated slow 4G). One run per page; scores vary between runs.
+
 Date: 13 December 2026. Everything below was run on the static build (`npm run generate`), served locally by `scripts/serve-static.mjs` with gzip, on Windows 11 with Microsoft Edge (Chromium). Nothing here has been measured on the production host yet: numbers there will depend on its compression, caching and latency.
 
 ## Automated checks
@@ -34,7 +64,7 @@ The skipped end-to-end test is the mobile menu test on the desktop project (it o
 
 ## Lighthouse (measured)
 
-Measured before two last changes (new home photo, Notebook section removed from `/work`): measure the home page again before publishing.
+Measured on the previous design: obsolete since the 14 December redesign.
 
 Lighthouse 12, Edge headless, three runs per page and preset. The table shows the three runs; the mobile preset simulates a mid-range phone on a slow 4G connection.
 

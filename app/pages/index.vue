@@ -11,11 +11,14 @@ usePageSeo(() => ({
 <template>
   <div>
     <HomeHero />
+    <!-- Three interludes, each its own printed device: contact sheet, letterboxed figure, colour bar. -->
+    <HomeInterludeSheet />
     <HomeWork />
     <HomeAbout />
     <HomeExpertise />
+    <HomeInterludeFigure />
     <HomeExperience />
-    <HomePhotography />
+    <HomeInterludeBar />
     <HomeContactInvite />
   </div>
 </template>

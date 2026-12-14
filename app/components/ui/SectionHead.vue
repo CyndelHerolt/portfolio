@@ -1,5 +1,5 @@
 <script setup lang="ts">
-/** Numbered section heading: "02 — Selected work", with an optional intro. */
+/** Numbered section heading, set as a poster: "01 ●——" then the title in heavy condensed capitals. */
 withDefaults(defineProps<{ index?: string; title: string; titleId?: string; intro?: string; level?: 1 | 2 }>(), {
   index: undefined,
   titleId: undefined,
@@ -10,8 +10,12 @@ withDefaults(defineProps<{ index?: string; title: string; titleId?: string; intr
 
 <template>
   <header class="head grid">
-    <p v-if="index" class="index label" aria-hidden="true">{{ index }}</p>
-    <component :is="`h${level}`" :id="titleId" v-reveal class="title" :class="{ 'is-page': level === 1 }">{{ title }}</component>
+    <div v-if="index" class="hud marker" aria-hidden="true">
+      <span class="num">{{ index }}</span>
+      <span class="dot" />
+      <span class="rule" />
+    </div>
+    <component :is="`h${level}`" :id="titleId" v-reveal class="title display" :class="{ 'is-page': level === 1 }">{{ title }}</component>
     <p v-if="intro" v-reveal:1 class="intro">{{ intro }}</p>
     <div class="actions"><slot /></div>
   </header>
@@ -24,20 +28,23 @@ withDefaults(defineProps<{ index?: string; title: string; titleId?: string; intr
   align-items: end;
 }
 
-.index {
+.marker {
   grid-column: 1 / -1;
+}
+
+.num {
+  color: var(--accent);
 }
 
 .title {
   grid-column: 1 / -1;
-  font-size: var(--step-4);
-  line-height: 1;
-  letter-spacing: var(--tracking-display);
+  font-size: var(--step-5);
+  overflow-wrap: anywhere;
+  hyphens: auto;
 }
 
 .title.is-page {
-  font-size: var(--step-5);
-  line-height: var(--leading-tight);
+  font-size: var(--step-display);
 }
 
 .intro {
@@ -57,14 +64,8 @@ withDefaults(defineProps<{ index?: string; title: string; titleId?: string; intr
 }
 
 @media (min-width: 64rem) {
-  .index {
-    grid-column: 1 / 3;
-    align-self: start;
-    padding-top: 0.6em;
-  }
-
   .title {
-    grid-column: 3 / 9;
+    grid-column: 1 / 9;
   }
 
   .intro {
@@ -72,7 +73,7 @@ withDefaults(defineProps<{ index?: string; title: string; titleId?: string; intr
   }
 
   .actions {
-    grid-column: 3 / -1;
+    grid-column: 1 / -1;
   }
 }
 </style>

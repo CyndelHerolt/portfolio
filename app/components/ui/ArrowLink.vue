@@ -56,15 +56,24 @@ const isExternal = computed(() => props.external || /^https?:/.test(props.to))
     border-color var(--duration-fast) ease;
 }
 
-.is-solid {
-  background: var(--ink);
-  color: var(--paper);
+.is-solid,
+.is-outline {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
-.is-solid:hover {
+.is-solid {
   background: var(--accent);
   border-color: var(--accent);
   color: var(--accent-ink);
+}
+
+.is-solid:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
 }
 
 .is-outline:hover {

@@ -1,0 +1,85 @@
+{
+  "$comment": "Halftone screens built by scripts/halftones.mjs from the optimised photographs. Keys are image ids (assets-src/images.json). cell: dot spacing in px; floor: tones below it print nothing (0-1); gamma > 1 thins the light tones; invert: dots in the shadows instead of the lights.",
+  "paleo-canine-skull": {
+    "cell": 11,
+    "floor": 0.2,
+    "gamma": 1.4
+  },
+  "paleo-ox-skull": {
+    "cell": 11,
+    "floor": 0.22,
+    "gamma": 1.4
+  },
+  "paleo-horns": {
+    "cell": 11,
+    "floor": 0.3,
+    "gamma": 1.6
+  },
+  "paleo-primate": {
+    "cell": 11,
+    "floor": 0.22,
+    "gamma": 1.4
+  },
+  "paleo-ribcage": {
+    "cell": 11,
+    "floor": 0.3,
+    "gamma": 1.6
+  },
+  "paleo-horses": {
+    "cell": 11,
+    "floor": 0.3,
+    "gamma": 1.6
+  },
+  "kyoto-pagoda-wires": {
+    "cell": 10,
+    "floor": 0.35,
+    "gamma": 1.3,
+    "invert": true
+  },
+  "malta-balconies": {
+    "cell": 11,
+    "floor": 0.3,
+    "gamma": 1.4,
+    "invert": true
+  },
+  "paleo-teeth": {
+    "cell": 10,
+    "floor": 0.25,
+    "gamma": 1.4
+  },
+  "aquarium-jellyfish": {
+    "cell": 8,
+    "floor": 0.16,
+    "gamma": 1.0
+  },
+  "music-bassist": {
+    "cell": 8,
+    "floor": 0.06,
+    "gamma": 0.7
+  },
+  "japan-torii": {
+    "cell": 8,
+    "floor": 0.1,
+    "gamma": 0.8
+  },
+  "fireworks-red": {
+    "cell": 8,
+    "floor": 0.08,
+    "gamma": 0.8
+  },
+  "nevache-scree": {
+    "cell": 8,
+    "floor": 0.2,
+    "gamma": 1.2
+  },
+  "japan-lanterns": {
+    "cell": 8,
+    "floor": 0.08,
+    "gamma": 0.8
+  },
+  "malta-church": {
+    "cell": 8,
+    "floor": 0.2,
+    "gamma": 1.3
+  }
+}

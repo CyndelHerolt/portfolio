@@ -12,7 +12,6 @@
   "nav": {
     "work": "Work",
     "about": "About",
-    "photography": "Photography",
     "contact": "Contact",
     "resume": "Résumé"
   },
@@ -33,8 +32,6 @@
     "ctaWork": "Explore my work",
     "ctaResume": "View résumé",
     "figure": "Fig. 01",
-    "photoCaption": "Hi, it's me!",
-    "photoAlt": "Cyndel Herolt at a concert, in glasses and a denim jacket, chin resting on one hand, stage lights behind. Black-and-white photograph framed by a torn-paper collage.",
     "facts": {
       "experience": "Building production software since 2022",
       "stack": "Symfony · API Platform · Vue.js · Nuxt",
@@ -42,6 +39,13 @@
     }
   },
   "home": {
+    "interludeFigure": "Fig. 02",
+    "interludeCaption": "FRAGILE, 2026.",
+    "interludeSheet": "Sheet 01 — screens cut from my photographs",
+    "interludeInk": "Ink",
+    "interludeRed": "Signal red",
+    "interludePaper": "Paper",
+    "interludeScreen": "Screen {value}%",
     "workTitle": "Selected work",
     "workIntro": "Applications used by a whole university institute, and the design practice behind them.",
     "allWork": "All projects",
@@ -52,9 +56,6 @@
     "expertiseTitle": "Expertise",
     "expertiseIntro": "Four areas, one way of working: understand the need, structure it, then make it clear.",
     "experienceTitle": "Experience",
-    "photoTitle": "Photography",
-    "photoIntro": "The practice that taught me to look. A short selection; the rest has its own page.",
-    "photoMore": "See the photographs",
     "contactTitle": "Have something in mind?",
     "contactTitle2": "Let’s talk."
   },
@@ -98,6 +99,14 @@
   "about": {
     "title": "About",
     "lede": "Developer by trade, image-maker by training. I build software that people use every day, and I care about how it reads.",
+    "offscreenCaption": "Namba Yasaka, Osaka, 2025.",
+    "offscreenFigure": "Fig. 03",
+    "offscreenTag": "Photography · Analogue collage",
+    "offscreenTitle": "Off screen",
+    "offscreenBody": "Away from the keyboard, I take photographs: travelling, in the street, in museums. I also make analogue collages, on paper, with scissors and glue. Every photograph on this site is mine; here I rework them into halftone screens and two-colour prints, the way one would prepare them for print.",
+    "offscreenMore": "My collages and the rest of my pictures live on Instagram.",
+    "offscreenLink": "{'@'}cyndel_hlt on Instagram",
+    "portraitFigure": "Fig. 02",
     "portraitCaption": "teamLab Borderless, Tokyo, 2025.",
     "storyTitle": "The long way round",
     "skillsTitle": "Skills",
@@ -106,22 +115,6 @@
     "educationTitle": "Education",
     "certificationsTitle": "Certification",
     "languagesTitle": "Languages"
-  },
-  "photography": {
-    "title": "Photography",
-    "lede": "I photograph structure and light: lattices, wires, bones, stone, stages, light trails. Eight series, shot over the years with whatever camera I had at the time.",
-    "series": "Series",
-    "count": "{count} photograph | {count} photographs",
-    "open": "Open photograph: {alt}",
-    "instagram": "More on Instagram"
-  },
-  "lightbox": {
-    "label": "Photograph viewer",
-    "close": "Close",
-    "previous": "Previous photograph",
-    "next": "Next photograph",
-    "position": "{current} of {total}",
-    "hint": "Use arrow keys to navigate, Escape to close."
   },
   "contact": {
     "title": "Contact",
@@ -153,9 +146,9 @@
     "title": "Legal notice"
   },
   "footer": {
-    "colophon": "Set in Instrument Sans, Instrument Serif and IBM Plex Mono. Built with Nuxt. No cookies, no tracking.",
+    "colophon": "Set in Archivo, Instrument Serif and IBM Plex Mono. Built with Nuxt. No cookies, no tracking.",
     "legal": "Legal notice",
-    "rights": "All photographs © Cyndel Herolt.",
+    "rights": "All photographs on this site are my own.",
     "top": "Back to top"
   },
   "error": {
@@ -174,8 +167,6 @@
     "workDescription": "Case studies by Cyndel Herolt: UniServices, a modular Symfony and Vue.js university suite, UniFolio, and graphic design work.",
     "aboutTitle": "About",
     "aboutDescription": "From graphic design and photography to full-stack development: the path, skills and education of Cyndel Herolt.",
-    "photographyTitle": "Photography",
-    "photographyDescription": "Photographs by Cyndel Herolt: Japan, a palaeontology gallery, Malta, concerts, fireworks, the Alps, an aquarium and a skatepark.",
     "contactTitle": "Contact",
     "contactDescription": "Contact Cyndel Herolt, full-stack web developer based in France and open to international opportunities.",
     "resumeTitle": "Résumé",

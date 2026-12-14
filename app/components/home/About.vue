@@ -1,20 +1,24 @@
 <script setup lang="ts">
-import { portrait } from '~~/content/photography'
+import { halftones } from '~~/content/visuals'
 
 const { t } = useI18n()
-const { l } = useLocalized()
 const localePath = useLocalePath()
 </script>
 
 <template>
   <section class="section container" aria-labelledby="about-title">
     <div class="grid">
-      <p class="index label" aria-hidden="true">02</p>
+      <div class="index hud" aria-hidden="true">
+        <span class="num">02</span>
+        <span class="dot" />
+        <span class="rule" />
+      </div>
       <h2 id="about-title" class="sr-only">{{ t('home.aboutTitle') }}</h2>
 
-      <UiFrame v-reveal="'mask'" class="portrait" :caption="t('about.portraitCaption')">
-        <UiResponsiveImage :id="portrait.id" :alt="l(portrait.alt)" sizes="(min-width: 64rem) 33vw, 75vw" ratio="4 / 5" class="crop" />
-      </UiFrame>
+      <!-- A primate skeleton from the Paris palaeontology gallery, as a halftone screen. -->
+      <div class="visual">
+        <UiHalftone :id="halftones.primate" class="screen" />
+      </div>
 
       <div class="text">
         <p v-reveal class="statement serif">{{ t('home.aboutLede') }}</p>
@@ -34,13 +38,17 @@ const localePath = useLocalePath()
   grid-column: 1 / -1;
 }
 
-.portrait {
-  grid-column: 1 / 4;
+.index .num {
+  color: var(--accent);
 }
 
-/* The silhouette sits left of centre in the original frame. */
-.crop :deep(img) {
-  object-position: 38% 50%;
+.visual {
+  grid-column: 1 / -1;
+  max-width: 26rem;
+}
+
+.screen {
+  width: 100%;
 }
 
 .text {
@@ -53,9 +61,10 @@ const localePath = useLocalePath()
 
 .statement {
   font-size: var(--step-5);
-  line-height: 0.98;
+  line-height: 0.95;
   letter-spacing: -0.025em;
   max-width: 12ch;
+  font-style: italic;
 }
 
 .body {
@@ -66,8 +75,9 @@ const localePath = useLocalePath()
 }
 
 @media (min-width: 48rem) {
-  .portrait {
+  .visual {
     grid-column: 1 / 5;
+    max-width: none;
   }
 
   .text {
@@ -81,8 +91,8 @@ const localePath = useLocalePath()
     grid-column: 1 / 3;
   }
 
-  .portrait {
-    grid-column: 3 / 7;
+  .visual {
+    grid-column: 2 / 7;
     grid-row: 1 / span 2;
   }
 

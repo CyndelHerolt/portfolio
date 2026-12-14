@@ -19,6 +19,7 @@ withDefaults(defineProps<{ figure?: string; caption?: string; marks?: boolean }>
         <span class="mark tr" aria-hidden="true" />
         <span class="mark bl" aria-hidden="true" />
         <span class="mark br" aria-hidden="true" />
+        <span class="reg" aria-hidden="true" />
       </template>
     </div>
     <figcaption v-if="caption || figure" class="caption">
@@ -46,7 +47,7 @@ withDefaults(defineProps<{ figure?: string; caption?: string; marks?: boolean }>
   position: absolute;
   width: var(--mark);
   height: var(--mark);
-  border-color: var(--ink);
+  border-color: var(--accent);
   border-style: solid;
   border-width: 0;
   pointer-events: none;
@@ -78,6 +79,27 @@ withDefaults(defineProps<{ figure?: string; caption?: string; marks?: boolean }>
   right: calc(var(--gap) * -1);
   border-bottom-width: 1px;
   border-right-width: 1px;
+}
+
+/* Registration mark, as on a print proof. */
+.reg {
+  position: absolute;
+  top: 50%;
+  right: calc(var(--gap) * -1 - 1.4rem);
+  width: 0.9rem;
+  height: 0.9rem;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  background:
+    linear-gradient(var(--accent), var(--accent)) center / 1px 160% no-repeat,
+    linear-gradient(var(--accent), var(--accent)) center / 160% 1px no-repeat;
+  pointer-events: none;
+}
+
+@media (max-width: 30rem) {
+  .reg {
+    display: none;
+  }
 }
 
 .caption {

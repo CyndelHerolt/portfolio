@@ -6,7 +6,6 @@ const route = useRoute()
 const links = computed(() => [
   { to: localePath('/work'), label: t('nav.work') },
   { to: localePath('/about'), label: t('nav.about') },
-  { to: localePath('/photography'), label: t('nav.photography') },
   { to: localePath('/contact'), label: t('nav.contact') },
 ])
 

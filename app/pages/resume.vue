@@ -22,7 +22,7 @@ const colon = computed(() => (locale.value === 'fr' ? ' :' : ':'))
 <template>
   <div class="container page">
     <div class="screen-only toolbar">
-      <h1 class="page-title">{{ t('resume.title') }}</h1>
+      <h1 class="page-title display">{{ t('resume.title') }}</h1>
       <p class="lede">{{ t('resume.lede') }}</p>
       <div class="actions">
         <UiArrowLink to="/cv/cyndel-herolt-resume-en.pdf" variant="solid" download>{{ t('resume.downloadEn') }}</UiArrowLink>

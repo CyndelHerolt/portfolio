@@ -12,6 +12,10 @@
  *                                given by the PHOTO_SOURCE environment variable
  *                                (default: assets-src/photos, not committed)
  *
+ * Photographs listed in assets-src/halftones.json are only the raw material
+ * of a halftone screen and are never shown as such: they get a single variant
+ * (the largest width) in assets-src/halftone-sources/, which is not published.
+ *
  * Outputs are committed, so the site builds without the originals: a missing
  * source keeps its previous output. Camera metadata (including GPS position)
  * is never copied to the outputs.
@@ -32,6 +36,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const sourceDir = join(root, 'assets-src')
 const photoDir = resolve(process.env.PHOTO_SOURCE ?? join(sourceDir, 'photos'))
 const outputDir = join(root, 'public', 'images')
+const halftoneDir = join(sourceDir, 'halftone-sources')
 const manifestPath = join(root, 'content', 'generated', 'image-manifest.json')
 
 /** Widths in CSS pixels × density that the layouts actually request. */
@@ -44,7 +49,7 @@ const WEBP = { quality: 72, effort: 6, smartSubsample: true }
 const MAX_BYTES = 450_000
 const FALLBACK_QUALITIES = [64, 56, 48]
 /** Bump when the encoding settings change, so every image is rebuilt. */
-const SETTINGS = `v3:${WIDTHS.join(',')}:${JSON.stringify(WEBP)}:${MAX_BYTES}`
+const SETTINGS = `v4:${WIDTHS.join(',')}:${JSON.stringify(WEBP)}:${MAX_BYTES}`
 
 const force = process.argv.includes('--force')
 /** --only=id1,id2 rebuilds just these images (others keep their output). */
@@ -54,11 +59,13 @@ const only = new Set(
 
 const sources = JSON.parse(readFileSync(join(sourceDir, 'images.json'), 'utf8'))
 delete sources.$comment
+const halftoneIds = new Set(Object.keys(JSON.parse(readFileSync(join(sourceDir, 'halftones.json'), 'utf8'))))
 
 const previous = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {}
 const manifest = {}
 
 mkdirSync(outputDir, { recursive: true })
+mkdirSync(halftoneDir, { recursive: true })
 mkdirSync(dirname(manifestPath), { recursive: true })
 
 const toHex = ({ r, g, b }) => `#${[r, g, b].map((v) => v.toString(16).padStart(2, '0')).join('')}`
@@ -74,8 +81,10 @@ for (const [id, relativePath] of Object.entries(sources)) {
     continue
   }
 
+  const halftone = halftoneIds.has(id)
+  const dir = halftone ? halftoneDir : outputDir
   const { size, mtimeMs } = statSync(input)
-  const fingerprint = createHash('sha1').update(`${SETTINGS}:${relativePath}:${size}:${mtimeMs}`).digest('hex').slice(0, 10)
+  const fingerprint = createHash('sha1').update(`${SETTINGS}:${relativePath}:${size}:${mtimeMs}:${halftone}`).digest('hex').slice(0, 10)
   const requested = force || only.has(id)
   if (!requested && previous[id]?.fingerprint === fingerprint) {
     manifest[id] = previous[id]
@@ -90,7 +99,7 @@ for (const [id, relativePath] of Object.entries(sources)) {
     .then(({ info }) => info)
   const { dominant } = await base.clone().stats()
 
-  const targets = [...new Set(WIDTHS.map((w) => Math.min(w, width)))].sort((a, b) => a - b)
+  const targets = [...new Set((halftone ? WIDTHS.slice(-1) : WIDTHS).map((w) => Math.min(w, width)))].sort((a, b) => a - b)
   const widths = []
 
   for (const target of targets) {
@@ -111,23 +120,34 @@ for (const [id, relativePath] of Object.entries(sources)) {
       w = Math.round((w * 0.85) / 16) * 16
     }
     if (widths.includes(w)) continue
-    writeFileSync(join(outputDir, `${id}-${w}.webp`), buffer)
+    writeFileSync(join(dir, `${id}-${w}.webp`), buffer)
     widths.push(w)
     bytes += buffer.length
   }
 
-  manifest[id] = { width, height, color: toHex(dominant), widths, fingerprint }
+  manifest[id] = { width, height, color: toHex(dominant), widths, fingerprint, ...(halftone && { halftone: true }) }
   built++
   console.log(`✓ ${id} (${width}×${height}) → ${widths.join(', ')}`)
 }
 
 // Remove outputs that no longer belong to any image (renamed, removed, old widths or formats).
-const expected = new Set(Object.entries(manifest).flatMap(([id, { widths }]) => widths.map((w) => `${id}-${w}.webp`)))
+const filesOf = (halftone) =>
+  new Set(
+    Object.entries(manifest)
+      .filter(([, entry]) => Boolean(entry.halftone) === halftone)
+      .flatMap(([id, { widths }]) => widths.map((w) => `${id}-${w}.webp`)),
+  )
+const expected = filesOf(false)
 let removed = 0
-for (const file of readdirSync(outputDir)) {
-  if (/\.(webp|avif)$/.test(file) && !expected.has(file)) {
-    rmSync(join(outputDir, file))
-    removed++
+for (const [dir, keep] of [
+  [outputDir, expected],
+  [halftoneDir, filesOf(true)],
+]) {
+  for (const file of readdirSync(dir)) {
+    if (/\.(webp|avif)$/.test(file) && !keep.has(file)) {
+      rmSync(join(dir, file))
+      removed++
+    }
   }
 }
 

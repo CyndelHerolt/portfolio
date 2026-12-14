@@ -88,7 +88,7 @@ export const iutCommunication: Project = {
   links: {},
   copy: {
     en: {
-      title: 'IUT de Troyes — Visual communication',
+      title: 'Visual communication',
       category: 'Graphic design · Print, signage, digital',
       summary:
         'Campaigns, signage and event identities for the institute where I work as a developer. Graphic design is not my job title; it is the practice that shaped how I design interfaces.',
@@ -162,7 +162,7 @@ export const iutCommunication: Project = {
       ],
     },
     fr: {
-      title: 'IUT de Troyes — Communication visuelle',
+      title: 'Communication visuelle',
       category: 'Graphisme · Print, signalétique, digital',
       summary:
         'Campagnes, signalétique et identités d’événements pour l’établissement où je travaille comme développeuse. Le graphisme n’est pas mon métier ; c’est la pratique qui a façonné ma manière de concevoir des interfaces.',
@@ -177,7 +177,7 @@ export const iutCommunication: Project = {
             {
               type: 'text',
               paragraphs: [
-                'En parallèle du développement, j\'ai eu l\'occasion de créer des supports imprimés et numériques pour les événements de l’IUT. Ce sont de petits projets, avec des dates fixes et de vraies contraintes : la date limite de l’imprimeur, un panneau lisible depuis l’autre bout d’un hall, un visuel qui doit fonctionner sur un téléphone.',
+                "En parallèle du développement, j'ai eu l'occasion de créer des supports imprimés et numériques pour les événements de l’IUT. Ce sont de petits projets, avec des dates fixes et de vraies contraintes : la date limite de l’imprimeur, un panneau lisible depuis l’autre bout d’un hall, un visuel qui doit fonctionner sur un téléphone.",
               ],
             },
           ],

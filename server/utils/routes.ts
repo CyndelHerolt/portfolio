@@ -1,6 +1,6 @@
 import { projects } from '../../content/projects'
 
-export const STATIC_PAGES = ['/', '/work', '/about', '/photography', '/contact', '/resume', '/legal'] as const
+export const STATIC_PAGES = ['/', '/work', '/about', '/contact', '/resume', '/legal'] as const
 
 /** Every indexable path, without locale prefix. */
 export function sitePaths(): string[] {

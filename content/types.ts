@@ -175,25 +175,6 @@ export interface Project {
   copy: Localized<ProjectCopy>
 }
 
-/* --------------------------------------------------------------- Photography */
-
-export interface Photo {
-  id: string
-  alt: Localized
-  place: Localized
-  /** ISO year or year-month. */
-  date?: string
-  caption?: Localized
-}
-
-export interface PhotoSeries {
-  id: string
-  title: Localized
-  place: Localized
-  intro: Localized
-  photos: Photo[]
-}
-
 /* ------------------------------------------------------------------- Images */
 
 export interface ImageManifestEntry {
@@ -202,6 +183,8 @@ export interface ImageManifestEntry {
   color: string
   widths: number[]
   fingerprint: string
+  /** Raw material of a halftone screen only: kept in assets-src/halftone-sources, never published. */
+  halftone?: boolean
 }
 
 export type ImageManifest = Record<string, ImageManifestEntry>

@@ -23,8 +23,10 @@ const number = computed(() => String(props.index + 1).padStart(2, '0'))
     </div>
 
     <div class="text">
-      <p class="label number" aria-hidden="true">{{ number }} — {{ t(`work.kinds.${project.kind}`) }}</p>
-      <component :is="`h${headingLevel ?? 3}`" class="title">
+      <p class="label number" aria-hidden="true">
+        <span class="num">{{ number }}</span> — {{ t(`work.kinds.${project.kind}`) }}
+      </p>
+      <component :is="`h${headingLevel ?? 3}`" class="title display">
         <NuxtLink :to="localePath(`/work/${project.slug}`)" class="stretched">{{ copy.title }}</NuxtLink>
       </component>
       <p class="summary">{{ copy.summary }}</p>
@@ -58,7 +60,7 @@ const number = computed(() => String(props.index + 1).padStart(2, '0'))
   position: relative;
   row-gap: var(--space-5);
   padding-block: var(--space-7);
-  border-top: 1px solid var(--line);
+  border-top: 2px solid var(--ink);
 }
 
 .media,
@@ -66,14 +68,23 @@ const number = computed(() => String(props.index + 1).padStart(2, '0'))
   grid-column: 1 / -1;
 }
 
+/* The title is sized on the width of its column (see .title). */
+.text {
+  container-type: inline-size;
+}
+
 .number {
   margin-bottom: var(--space-3);
 }
 
+.number .num {
+  color: var(--accent);
+}
+
+/* Never larger than the column allows for the longest word ("Communication"). */
 .title {
-  font-size: var(--step-4);
-  line-height: 1;
-  letter-spacing: var(--tracking-display);
+  font-size: min(var(--step-4), 11.5cqi);
+  line-height: 0.9;
 }
 
 .stretched {
@@ -150,9 +161,8 @@ const number = computed(() => String(props.index + 1).padStart(2, '0'))
 
 .title {
   transition: color var(--duration-fast) ease;
-  /* Safety net for long single words ("Communication") in narrow columns. */
-  overflow-wrap: break-word;
-  hyphens: auto;
+  /* Words are never cut: the font size above keeps them whole. */
+  hyphens: manual;
 }
 
 @media (min-width: 64rem) {

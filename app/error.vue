@@ -23,7 +23,7 @@ function home() {
   <NuxtLayout>
     <div class="container page grid">
       <p class="label code">{{ t('error.code', { code: error.statusCode }) }}</p>
-      <h1 class="title">{{ notFound ? t('error.notFoundTitle') : t('error.genericTitle') }}</h1>
+      <h1 class="title display">{{ notFound ? t('error.notFoundTitle') : t('error.genericTitle') }}</h1>
       <div class="body">
         <p v-if="notFound" class="text">{{ t('error.notFoundBody') }}</p>
         <button type="button" class="home" @click="home">{{ t('error.home') }} <span aria-hidden="true">→</span></button>

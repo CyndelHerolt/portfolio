@@ -15,7 +15,7 @@ The site is bilingual (English by default, French under `/fr`), statically gener
 | Images               | Build-time pipeline with `sharp`: light WebP, three widths, dominant colour placeholder, metadata stripped |
 | Styling              | Plain CSS with design tokens (custom properties); no CSS framework                                         |
 | Motion               | CSS transitions, `IntersectionObserver`, View Transitions API; no animation library                        |
-| Fonts                | Instrument Sans, Instrument Serif, IBM Plex Mono (SIL OFL), self-hosted via Fontsource                     |
+| Fonts                | Archivo, Instrument Serif, IBM Plex Mono (SIL OFL), self-hosted via Fontsource                             |
 | Quality              | ESLint, Prettier, `vue-tsc`, Vitest, Playwright, axe-core, GitHub Actions                                  |
 
 ## Getting started

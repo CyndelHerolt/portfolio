@@ -12,7 +12,6 @@
   "nav": {
     "work": "Projets",
     "about": "À propos",
-    "photography": "Photographie",
     "contact": "Contact",
     "resume": "CV"
   },
@@ -33,8 +32,6 @@
     "ctaWork": "Découvrir mes projets",
     "ctaResume": "Voir le CV",
     "figure": "Fig. 01",
-    "photoCaption": "Coucou c'est moi !",
-    "photoAlt": "Cyndel Herolt en concert, lunettes et veste en jean, le menton posé sur la main, les lumières de la scène derrière. Photographie en noir et blanc encadrée d’un collage de papier déchiré.",
     "facts": {
       "experience": "Développe des logiciels en production depuis 2022",
       "stack": "Symfony · API Platform · Vue.js · Nuxt",
@@ -42,6 +39,13 @@
     }
   },
   "home": {
+    "interludeFigure": "Fig. 02",
+    "interludeCaption": "FRAGILE, 2026.",
+    "interludeSheet": "Planche 01 — trames tirées de mes photographies",
+    "interludeInk": "Encre",
+    "interludeRed": "Rouge signal",
+    "interludePaper": "Papier",
+    "interludeScreen": "Trame {value} %",
     "workTitle": "Projets choisis",
     "workIntro": "Des applications utilisées par tout un institut universitaire, et la pratique graphique qui les accompagne.",
     "allWork": "Tous les projets",
@@ -52,9 +56,6 @@
     "expertiseTitle": "Expertise",
     "expertiseIntro": "Quatre domaines, une même manière de travailler : comprendre le besoin, le structurer, puis le rendre clair.",
     "experienceTitle": "Expérience",
-    "photoTitle": "Photographie",
-    "photoIntro": "La pratique qui m’a appris à regarder. Une courte sélection ; la suite a sa propre page.",
-    "photoMore": "Voir les photographies",
     "contactTitle": "Un projet en tête ?",
     "contactTitle2": "Parlons-en."
   },
@@ -98,6 +99,14 @@
   "about": {
     "title": "À propos",
     "lede": "Développeuse de métier, créatrice d’images de formation. Je construis des logiciels utilisés au quotidien, et je tiens à ce qu’ils se lisent bien.",
+    "offscreenCaption": "Namba Yasaka, Osaka, 2025.",
+    "offscreenFigure": "Fig. 03",
+    "offscreenTag": "Photographie · Collage analogique",
+    "offscreenTitle": "Hors écran",
+    "offscreenBody": "Loin du clavier, je photographie : en voyage, dans la rue, au musée. Je pratique aussi le collage analogique, sur papier, aux ciseaux et à la colle. Toutes les photographies de ce site sont les miennes ; je les retravaille ici en trames et en bichromies, comme on préparerait une impression.",
+    "offscreenMore": "Mes collages et le reste de mes images vivent sur Instagram.",
+    "offscreenLink": "{'@'}cyndel_hlt sur Instagram",
+    "portraitFigure": "Fig. 02",
     "portraitCaption": "teamLab Borderless, Tokyo, 2025.",
     "storyTitle": "Le chemin le plus long",
     "skillsTitle": "Compétences",
@@ -106,22 +115,6 @@
     "educationTitle": "Formation",
     "certificationsTitle": "Certification",
     "languagesTitle": "Langues"
-  },
-  "photography": {
-    "title": "Photographie",
-    "lede": "Je photographie la structure et la lumière. Huit séries, prises au fil des années.",
-    "series": "Séries",
-    "count": "{count} photographie | {count} photographies",
-    "open": "Ouvrir la photographie : {alt}",
-    "instagram": "Plus sur Instagram"
-  },
-  "lightbox": {
-    "label": "Visionneuse de photographies",
-    "close": "Fermer",
-    "previous": "Photographie précédente",
-    "next": "Photographie suivante",
-    "position": "{current} sur {total}",
-    "hint": "Flèches pour naviguer, Échap pour fermer."
   },
   "contact": {
     "title": "Contact",
@@ -153,9 +146,9 @@
     "title": "Mentions légales"
   },
   "footer": {
-    "colophon": "Composé en Instrument Sans, Instrument Serif et IBM Plex Mono. Construit avec Nuxt. Sans cookies, sans suivi.",
+    "colophon": "Composé en Archivo, Instrument Serif et IBM Plex Mono. Construit avec Nuxt. Sans cookies, sans suivi.",
     "legal": "Mentions légales",
-    "rights": "Toutes les photographies © Cyndel Herolt.",
+    "rights": "Toutes les photographies de ce site sont les miennes.",
     "top": "Haut de page"
   },
   "error": {
@@ -174,8 +167,6 @@
     "workDescription": "Études de cas de Cyndel Herolt : UniServices, suite universitaire modulaire en Symfony et Vue.js, UniFolio, et travaux graphiques.",
     "aboutTitle": "À propos",
     "aboutDescription": "Du graphisme et de la photographie au développement full-stack : le parcours, les compétences et la formation de Cyndel Herolt.",
-    "photographyTitle": "Photographie",
-    "photographyDescription": "Photographies de Cyndel Herolt : Japon, galerie de paléontologie, Malte, concerts, feu d’artifice, Alpes, aquarium et skatepark.",
     "contactTitle": "Contact",
     "contactDescription": "Contacter Cyndel Herolt, développeuse web full-stack basée en France, ouverte aux opportunités internationales.",
     "resumeTitle": "CV",

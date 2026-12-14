@@ -36,15 +36,27 @@ const year = 2026
         </p>
       </div>
     </div>
+    <p class="wordmark display" aria-hidden="true">{{ profile.name }}</p>
   </footer>
 </template>
 
 <style scoped>
 .footer {
   margin-top: var(--space-9);
-  padding-block: var(--space-7) var(--space-6);
-  border-top: 1px solid var(--line);
+  padding-top: var(--space-7);
+  border-top: 2px solid var(--ink);
   font-size: var(--step--1);
+  overflow: hidden;
+}
+
+/* The name, as large as the page allows, cut by the bottom edge. */
+.wordmark {
+  margin: var(--space-7) 0 -0.12em;
+  color: var(--accent);
+  font-size: 15.4vw;
+  line-height: 0.8;
+  white-space: nowrap;
+  text-align: center;
 }
 
 .grid {

@@ -39,6 +39,34 @@ body {
   background: var(--selection);
 }
 
+/*
+ * Film grain over the whole page, as on printed stock. Generated noise (SVG
+ * turbulence), so no image to download; fixed and inert, it never catches
+ * the pointer and is not announced.
+ */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+  opacity: var(--grain-opacity);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 2.2 -.6'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Never printed: the résumé PDF stays light and its page white. */
+@media print {
+  body::after {
+    display: none;
+  }
+}
+
+@media (prefers-contrast: more) {
+  body::after {
+    display: none;
+  }
+}
+
 h1,
 h2,
 h3,
@@ -135,6 +163,42 @@ pre {
   font-family: var(--font-serif);
   font-weight: 400;
   letter-spacing: -0.01em;
+  text-transform: none;
+}
+
+/* Poster type: condensed, heavy capitals, set tight. */
+.display {
+  font-family: var(--font-sans);
+  font-weight: var(--display-weight);
+  font-stretch: var(--display-stretch);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-display);
+  text-transform: uppercase;
+}
+
+/* Small technical marks, as on a spec sheet: ⌖ 01 ●●○ */
+.hud {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.hud .dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.hud .rule {
+  flex: 1;
+  height: 1px;
+  background: var(--line-strong);
 }
 
 .lede {

@@ -6,7 +6,7 @@ import fr from '~~/i18n/locales/fr.json'
 import { story } from '~~/content/about'
 import manifest from '~~/content/generated/image-manifest.json'
 import { legal } from '~~/content/legal'
-import { allPhotos, featuredPhotoIds, photoSeries, portrait } from '~~/content/photography'
+import { caseScreens, halftones, offscreenPhoto, portrait } from '~~/content/visuals'
 import { certifications, education, experience, expertise, profile, skills } from '~~/content/profile'
 import { projects } from '~~/content/projects'
 
@@ -20,7 +20,6 @@ const root = fileURLToPath(new URL('../../', import.meta.url))
 const allContent = {
   story,
   legal,
-  photoSeries,
   portrait,
   profile,
   experience,
@@ -124,20 +123,45 @@ describe('images', () => {
 
   it('every referenced image exists in the manifest', () => {
     // Guard against the walker silently matching nothing.
-    expect(referenced.size).toBeGreaterThan(allPhotos.length)
+    expect(referenced.size).toBeGreaterThan(1)
     const missing = [...referenced].filter((id) => !(id in manifest))
     expect(missing).toEqual([])
   })
+
+  it('every decorative photograph exists, with its halftone screen', () => {
+    const missing = [...Object.values(halftones), offscreenPhoto.id].filter((id) => !(id in manifest))
+    expect(missing).toEqual([])
+    for (const id of Object.values(halftones)) {
+      expect(existsSync(`${root}public/textures/${id}.webp`), id).toBe(true)
+    }
+  })
+
+  it('every case study has its own halftone screen and its own placement', () => {
+    const screens = projects.map((project) => caseScreens[project.slug])
+    expect(screens.every(Boolean)).toBe(true)
+    expect(new Set(screens.map((screen) => screen!.id)).size).toBe(projects.length)
+    expect(new Set(screens.map((screen) => screen!.layout)).size).toBe(projects.length)
+  })
+
+  // Halftone sources are kept out of public/: they are never shown as photographs.
+  const fileOf = (id: string, width: number, halftone?: boolean) =>
+    `${root}${halftone ? 'assets-src/halftone-sources' : 'public/images'}/${id}-${width}.webp`
 
   it('every image in the manifest has its optimised files on disk', () => {
     const missing: string[] = []
     for (const [id, entry] of Object.entries(manifest)) {
       for (const width of entry.widths) {
-        const file = `${root}public/images/${id}-${width}.webp`
-        if (!existsSync(file)) missing.push(`${id}-${width}.webp`)
+        if (!existsSync(fileOf(id, width, entry.halftone))) missing.push(`${id}-${width}.webp`)
       }
     }
     expect(missing).toEqual([])
+  })
+
+  it('publishes only the photographs that are shown as such', () => {
+    const halftoneIds = Object.values(halftones) as string[]
+    for (const [id, entry] of Object.entries(manifest)) {
+      expect(Boolean(entry.halftone), id).toBe(halftoneIds.includes(id))
+    }
   })
 
   it('keeps every published image light', () => {
@@ -145,7 +169,7 @@ describe('images', () => {
     const heavy: string[] = []
     for (const [id, entry] of Object.entries(manifest)) {
       for (const width of entry.widths) {
-        const file = `${root}public/images/${id}-${width}.webp`
+        const file = fileOf(id, width, entry.halftone)
         if (existsSync(file) && statSync(file).size > 500_000) heavy.push(`${id}-${width}.webp`)
       }
     }
@@ -160,33 +184,6 @@ describe('images', () => {
       if (!alt.en?.trim() || !alt.fr?.trim()) problems.push(path)
     })
     expect(problems).toEqual([])
-  })
-})
-
-describe('photography', () => {
-  it('has a place for every series and photograph in both languages', () => {
-    for (const series of photoSeries) {
-      expect(series.place.en.trim(), `${series.id} English`).not.toBe('')
-      expect(series.place.fr.trim(), `${series.id} French`).not.toBe('')
-      for (const photo of series.photos) {
-        expect(photo.place.en.trim(), `${photo.id} English`).not.toBe('')
-        expect(photo.place.fr.trim(), `${photo.id} French`).not.toBe('')
-      }
-    }
-  })
-
-  it('has unique photo ids', () => {
-    const ids = allPhotos.map((photo) => photo.id)
-    expect(new Set(ids).size).toBe(ids.length)
-  })
-
-  it('features photographs that exist', () => {
-    const ids = new Set(allPhotos.map((photo) => photo.id))
-    for (const id of featuredPhotoIds) expect(ids.has(id), id).toBe(true)
-  })
-
-  it('uses ISO dates', () => {
-    for (const photo of allPhotos) if (photo.date) expect(photo.date, photo.id).toMatch(/^\d{4}(-\d{2})?$/)
   })
 })
 

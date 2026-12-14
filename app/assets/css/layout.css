@@ -1,3 +1,36 @@
+/* Halftone screens and poster type may bleed past the edge: never sideways scrolling. */
+main {
+  position: relative;
+  isolation: isolate;
+  overflow-x: clip;
+}
+
+/* The halftone screen at the head of an inner page, behind its title. */
+.page-screen {
+  position: absolute;
+  z-index: -1;
+  top: -2rem;
+  right: -18%;
+  width: min(85vw, 52rem);
+  /* Cropped to the height of the page title: it never runs under body text. */
+  height: clamp(12rem, 6rem + 22vw, 26rem);
+  aspect-ratio: auto !important;
+  /* Faint enough that the text set over it keeps its contrast. */
+  --halftone-opacity: 0.3;
+}
+
+@media (min-width: 64rem) {
+  .page-screen {
+    right: -4%;
+    width: min(46vw, 52rem);
+  }
+
+  /* Runs down beside a left-aligned figure, where there is no text. */
+  .page-screen.is-tall {
+    height: min(52vw, 46rem);
+  }
+}
+
 /* The editorial grid: 4 columns on phones, 8 on tablets, 12 from 1024px. */
 .container {
   width: 100%;

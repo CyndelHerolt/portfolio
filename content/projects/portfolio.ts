@@ -70,9 +70,9 @@ export const portfolio: Project = {
                 },
                 {
                   title: 'A build-time image pipeline',
-                  context: 'Full-screen photographs on a free static host.',
+                  context: 'My own photographs as the graphic material of the site, on a free static host.',
                   choice:
-                    'A sharp script reads the original photographs once and generates three WebP sizes, with a manifest of dimensions and placeholder colours.',
+                    'A sharp script reads the original photographs once and generates three WebP sizes, with a manifest of dimensions and placeholder colours. A second script turns some of them into halftone screens, used as CSS masks so they print in the colour of the current theme.',
                   tradeoff: 'Images are committed to the repository, but there is no image server to run or pay for, and no layout shift.',
                 },
                 {
@@ -162,9 +162,9 @@ export const portfolio: Project = {
                 },
                 {
                   title: 'Une chaîne d’images au build',
-                  context: 'Des photographies plein écran sur un hébergement statique gratuit.',
+                  context: 'Mes propres photographies comme matière graphique du site, sur un hébergement statique gratuit.',
                   choice:
-                    'Un script sharp lit une seule fois les photographies originales et génère trois tailles en WebP, avec un manifeste des dimensions et des couleurs de substitution.',
+                    'Un script sharp lit une seule fois les photographies originales et génère trois tailles en WebP, avec un manifeste des dimensions et des couleurs de substitution. Un second script en transforme certaines en trames de demi-teinte, utilisées comme masques CSS pour s’imprimer dans la couleur du thème actif.',
                   tradeoff:
                     'Les images sont versionnées dans le dépôt, mais il n’y a aucun serveur d’images à faire tourner ou à payer, et aucun décalage de mise en page.',
                 },

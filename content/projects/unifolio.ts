@@ -257,7 +257,7 @@ export const unifolio: Project = {
               items: [
                 'Modéliser le domaine avant les écrans. Le référentiel de compétences a guidé tout le reste.',
                 'Un outil se juge sur ses pires moments : imports, erreurs et cas limites comptent autant que le parcours principal.',
-                'La conception de la V2 m’a montré clairement ce que j\'avais fait de sérieux progrès en développement web et en conception.',
+                "La conception de la V2 m’a montré clairement ce que j'avais fait de sérieux progrès en développement web et en conception.",
               ],
             },
           ],
