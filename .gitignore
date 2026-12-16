@@ -29,3 +29,6 @@ assets-src/screens
 .vscode/*
 !.vscode/extensions.json
 *.log
+
+# Generated files
+CONTENT_TODO.md
